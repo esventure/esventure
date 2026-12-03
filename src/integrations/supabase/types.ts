@@ -24,6 +24,7 @@ export type Database = {
           phone: string | null
           project_plan: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -54,6 +55,7 @@ export type Database = {
           situation: string
           urgency: string
         }
+        ComputedFields: never
         Insert: {
           ai_response: string
           budget?: string | null
