@@ -1,12 +1,14 @@
 {
   "meta": {
-    "title": "Es Venture - Creative Digital Studio for Entrepreneurs"
+    "title": "Es Venture: digital studio for entrepreneurs"
   },
   "nav": {
     "work": "Work",
     "services": "Services",
     "studio": "Studio",
-    "startProject": "Start a project"
+    "startProject": "Start a project",
+    "tagline": "Digital studio for entrepreneurs",
+    "ventures": "Ventures"
   },
   "language": {
     "switchTo": "Switch language",
@@ -14,10 +16,10 @@
     "nl": "NL"
   },
   "hero": {
-    "eyebrow": "CREATIVE DIGITAL STUDIO FOR ENTREPRENEURS",
+    "eyebrow": "Digital studio for entrepreneurs",
     "titleStart": "You are the star of the show.",
     "titleHighlight": "",
-    "lead": "I make brands, websites and prototypes that show what makes your business different.",
+    "lead": "Es Venture is your digital point of contact. Looking for a logo and brand identity, want a website made, an app built or AI put to smart use in your business? I think along with you and handle it from A to Z. With the best value for money, because good digital work should be there for every entrepreneur.",
     "ctaPrimary": "See the work",
     "ctaSecondary": "Start a project",
     "portraitAlt": "Me, founder of Es Venture"
@@ -619,5 +621,40 @@
     "note": "This is a first indication. We set the real price together once I know exactly what you need.",
     "continue": "Looks right, send it to Esther",
     "error": "Something went wrong. Please try again."
+  },
+  "ventures": {
+    "eyebrow": "Ventures",
+    "title": "Four ways to move your business forward",
+    "lead": "A brand, a website, an app or AI. You choose what you need now. I take care of the rest.",
+    "unsure": "Not sure where to start?",
+    "cta": "Book a free intro call",
+    "comingSoon": "More about this Venture is coming soon.",
+    "back": "Back to Ventures",
+    "items": [
+      {
+        "name": "Brand Venture",
+        "bold": "Get a logo and brand identity made.",
+        "text": "Colours, typography and tone of voice in one brandbook.",
+        "link": "View Brand Venture"
+      },
+      {
+        "name": "Web Venture",
+        "bold": "Get a website made or improved.",
+        "text": "Design, build and findability in Google and AI search engines.",
+        "link": "View Web Venture"
+      },
+      {
+        "name": "App Venture",
+        "bold": "Get an app or tool built.",
+        "text": "For processes that now live in Excel and loose emails.",
+        "link": "View App Venture"
+      },
+      {
+        "name": "AI Venture",
+        "bold": "Put AI to work in your business.",
+        "text": "Agents and automations that fit how you work.",
+        "link": "View AI Venture"
+      }
+    ]
   }
 }

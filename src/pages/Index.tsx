@@ -3,12 +3,11 @@ import { Link } from "react-router-dom";
 import { motion, useReducedMotion } from "framer-motion";
 import { Head } from "vite-react-ssg";
 import { useTranslation } from "react-i18next";
-import { ArrowRight } from "lucide-react";
+import { AppWindow, ArrowRight, Globe, Palette, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Navigation from "@/components/Navigation";
 import CustomCursor from "@/components/CustomCursor";
 import CaseGrid from "@/components/work/CaseGrid";
-import type { CaseServiceRoute } from "@/components/work/caseContent";
 import { caseMedia, hostedAsset } from "@/components/work/caseMedia";
 import { analytics } from "@/lib/analytics";
 import estherYellow from "@/assets/esther-yellow.jpg";
@@ -33,8 +32,12 @@ const clients = [
   { src: landalLogo, alt: "Landal" },
 ];
 
-const routeParams = ["brand", "website", "prototype"];
-const routeCaseSlugs = ["dennis-gerrits", "studio-ingrid-de-reuver", "hap"];
+const ventureMeta = [
+  { slug: "brand", icon: Palette, text: "text-venture-brand", border: "border-t-venture-brand", iconBg: "bg-venture-brand/10" },
+  { slug: "web", icon: Globe, text: "text-venture-web", border: "border-t-venture-web", iconBg: "bg-venture-web/10" },
+  { slug: "app", icon: AppWindow, text: "text-venture-app", border: "border-t-venture-app", iconBg: "bg-venture-app/10" },
+  { slug: "ai", icon: Sparkles, text: "text-venture-ai", border: "border-t-venture-ai", iconBg: "bg-venture-ai/10" },
+];
 
 const Reveal = ({
   children,
@@ -98,7 +101,7 @@ const Index = () => {
   const { t } = useTranslation();
   const reduce = useReducedMotion();
   React.useEffect(() => analytics.initScrollTracking(), []);
-  const serviceRoutes = t("servicesRoutes.items", { returnObjects: true }) as CaseServiceRoute[];
+  const ventures = t("ventures.items", { returnObjects: true }) as Array<{ name: string; bold: string; text: string; link: string }>;
   const studioParagraphs = t("studio.paragraphs", { returnObjects: true }) as string[];
   const studioTitleRaw = t("studio.title") as string;
   const titleBreak = studioTitleRaw.indexOf(". ");
@@ -236,84 +239,46 @@ const Index = () => {
             </div>
           </section>
 
-          <section id="services" className="bg-paper py-20 text-paper-foreground md:py-32">
+          <section id="ventures" className="bg-paper py-20 text-paper-foreground md:py-32">
             <div className="container mx-auto px-4">
               <Reveal>
-                <Eyebrow className="text-primary mb-5">{t("servicesRoutes.eyebrow")}</Eyebrow>
+                <Eyebrow className="text-primary mb-5">{t("ventures.eyebrow")}</Eyebrow>
                 <h2 className="max-w-[18ch] font-display text-4xl font-bold leading-tight tracking-normal md:text-6xl">
-                  {t("servicesRoutes.title")}
+                  {t("ventures.title")}
                 </h2>
-
+                <p className="mt-5 max-w-[54ch] text-lg leading-relaxed text-plum/75">{t("ventures.lead")}</p>
               </Reveal>
 
-              <div className="mt-14 grid gap-6 lg:grid-cols-3">
-                {serviceRoutes.map((route, i) => {
-                  const stage = routeParams[i] ?? "brand";
-                  const media = caseMedia[routeCaseSlugs[i]];
-                  const screen = (stage === "brand" ? media?.brandbook?.[0] : undefined) ?? media?.screens[0];
+              <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                {ventures.map((v, i) => {
+                  const meta = ventureMeta[i];
+                  const Icon = meta.icon;
                   return (
-                    <Reveal key={route.title} delay={i * 0.08} className="h-full">
-                      <article className="flex h-full flex-col rounded-[1.75rem] border border-plum/15 bg-paper p-6 text-paper-foreground transition-transform duration-300 hover:-translate-y-1 md:p-7">
-                        <Link
-                          to={`/work/${routeCaseSlugs[i]}`}
-                          aria-label={t("work.cue")}
-                          className="relative block aspect-[5/3] overflow-hidden rounded-[1.25rem] bg-muted ring-1 ring-plum/10"
-                        >
-                          {screen ? (
-                            <img
-                              src={screen.src}
-                              alt={t(`casePage.captions.${screen.captionKey}`)}
-                              loading="lazy"
-                              className={
-                                screen.ratio === "tall"
-                                  ? "h-full w-full bg-paper object-contain p-2"
-                                  : "h-full w-full object-cover object-top"
-                              }
-                            />
-                          ) : null}
+                    <Reveal key={v.name} delay={i * 0.06} className="h-full">
+                      <article className={`flex h-full flex-col rounded-[1.75rem] border border-plum/15 border-t-4 bg-paper p-6 md:p-7 ${meta.border}`}>
+                        <span className={`flex h-12 w-12 items-center justify-center rounded-2xl ${meta.iconBg}`}>
+                          <Icon className={`h-6 w-6 ${meta.text}`} aria-hidden="true" />
+                        </span>
+                        <h3 className="mt-6 font-display text-2xl font-bold leading-tight">{v.name}</h3>
+                        <p className="mt-3 font-semibold leading-snug">{v.bold}</p>
+                        <p className="mt-2 flex-1 text-base leading-relaxed text-plum/75">{v.text}</p>
+                        <Link to={`/ventures/${meta.slug}`} className={`mt-6 inline-flex items-center gap-2 font-semibold hover:underline ${meta.text}`}>
+                          {v.link}
+                          <ArrowRight className="h-4 w-4" />
                         </Link>
-
-                        <h3 className="mt-8 font-display text-3xl font-bold leading-tight tracking-normal">{route.title}</h3>
-                        <p className="mt-4 text-sm font-semibold uppercase tracking-[0.14em] text-primary">{t("servicesRoutes.situationLabel")}</p>
-                        <p className="mt-2 text-base leading-relaxed text-plum/74">{route.situation}</p>
-                        <p className="mt-5 text-sm font-semibold uppercase tracking-[0.14em] text-primary">{t("servicesRoutes.approachLabel")}</p>
-                        <p className="mt-2 text-base leading-relaxed text-plum/82">{route.result}</p>
-                        <p className="mt-5 text-sm font-semibold uppercase tracking-[0.14em] text-primary">{t("servicesRoutes.deliverablesLabel")}</p>
-                        <ul className="mt-6 space-y-2 border-t border-plum/12 pt-5">
-                          {route.deliverables.map((deliverable) => (
-                            <li key={deliverable} className="text-sm leading-relaxed text-plum/72">
-                              {deliverable}
-                            </li>
-                          ))}
-                        </ul>
-                        <p className="mt-6 rounded-2xl bg-secondary p-4 text-sm leading-relaxed text-secondary-foreground">
-                          {route.example}
-                        </p>
-                        <Button asChild className="mt-6 rounded-full bg-primary text-primary-foreground hover:bg-coral hover:text-coral-foreground">
-                          <Link to={`/start-a-project?stage=${stage}`}>{t("servicesRoutes.cta")}</Link>
-                        </Button>
                       </article>
                     </Reveal>
                   );
                 })}
               </div>
+
               <Reveal delay={0.08}>
-                <div className="mt-8 border-t border-plum/15 pt-8 md:mt-10 md:pt-10">
-                  <div className="grid items-center gap-6 lg:grid-cols-[1fr_auto] lg:gap-12">
-                    <div>
-                      <Eyebrow className="mb-4 text-coral">{t("servicesRoutes.digital.label")}</Eyebrow>
-                      <h3 className="font-display text-3xl font-bold leading-tight md:text-4xl">
-                        {t("servicesRoutes.digital.title")}
-                      </h3>
-                      <p className="mt-4 max-w-[72ch] text-base leading-relaxed text-plum/75 md:text-lg">
-                        {t("servicesRoutes.digital.copy")}
-                      </p>
-                    </div>
-                    <Button onClick={openBooking} className="justify-self-start rounded-full bg-primary text-primary-foreground hover:bg-coral hover:text-coral-foreground">
-                      {t("servicesRoutes.digital.cta")}
-                      <ArrowRight className="ml-2 h-4 w-4" />
-                    </Button>
-                  </div>
+                <div className="mt-10 flex flex-col items-start gap-4 border-t border-plum/15 pt-8 sm:flex-row sm:items-center sm:justify-between">
+                  <p className="font-display text-2xl font-bold">{t("ventures.unsure")}</p>
+                  <Button onClick={openBooking} className="rounded-full bg-primary text-primary-foreground hover:bg-coral hover:text-coral-foreground">
+                    {t("ventures.cta")}
+                    <ArrowRight className="ml-2 h-4 w-4" />
+                  </Button>
                 </div>
               </Reveal>
             </div>

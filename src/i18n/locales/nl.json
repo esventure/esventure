@@ -1,12 +1,14 @@
 {
   "meta": {
-    "title": "Es Venture - Creatieve digitale studio voor ondernemers"
+    "title": "Es Venture: digitale studio voor ondernemers"
   },
   "nav": {
     "work": "Werk",
     "services": "Services",
     "studio": "Studio",
-    "startProject": "Start een project"
+    "startProject": "Start een project",
+    "tagline": "Digitale studio voor ondernemers",
+    "ventures": "Ventures"
   },
   "language": {
     "switchTo": "Wissel taal",
@@ -14,10 +16,10 @@
     "nl": "NL"
   },
   "hero": {
-    "eyebrow": "CREATIEVE DIGITALE STUDIO VOOR ONDERNEMERS",
+    "eyebrow": "Digitale studio voor ondernemers",
     "titleStart": "Jij bent de ster van de show.",
     "titleHighlight": "",
-    "lead": "Ik maak merken, websites en prototypes die uitstralen wie jij bent, en waarin mensen meteen snappen wat je doet.",
+    "lead": "Es Venture is je digitale aanspreekpunt. Zoek je een logo en huisstijl, wil je een website laten maken, een app laten bouwen of AI slim inzetten in je bedrijf? Ik denk met je mee en regel het van A tot Z. Met de beste prijs-kwaliteitverhouding, want goede digitale oplossingen horen er voor iedere ondernemer te zijn.",
     "ctaPrimary": "Mijn werk",
     "ctaSecondary": "Start een project",
     "portraitAlt": "Ik, oprichter van Es Venture"
@@ -619,5 +621,40 @@
     "note": "Dit is een eerste indicatie. De echte prijs bepalen we samen als ik precies weet wat je nodig hebt.",
     "continue": "Dit klopt wel, stuur het naar Esther",
     "error": "Er ging iets mis. Probeer het nog een keer."
+  },
+  "ventures": {
+    "eyebrow": "Ventures",
+    "title": "Vier manieren om je bedrijf verder te brengen",
+    "lead": "Een merk, een website, een app of AI. Je kiest wat je nu nodig hebt. Ik regel de rest.",
+    "unsure": "Weet je niet waar je moet beginnen?",
+    "cta": "Plan een gratis kennismaking",
+    "comingSoon": "Hier komt binnenkort meer over deze Venture.",
+    "back": "Terug naar Ventures",
+    "items": [
+      {
+        "name": "Brand Venture",
+        "bold": "Logo en huisstijl laten maken.",
+        "text": "Kleuren, typografie en tone of voice in één brandbook.",
+        "link": "Bekijk Brand Venture"
+      },
+      {
+        "name": "Web Venture",
+        "bold": "Website laten maken of verbeteren.",
+        "text": "Design, bouw en vindbaarheid in Google en AI-zoekmachines.",
+        "link": "Bekijk Web Venture"
+      },
+      {
+        "name": "App Venture",
+        "bold": "App of tool laten bouwen.",
+        "text": "Voor processen die nu in Excel en losse mails zitten.",
+        "link": "Bekijk App Venture"
+      },
+      {
+        "name": "AI Venture",
+        "bold": "AI inzetten in je bedrijf.",
+        "text": "Agents en automatiseringen die passen bij hoe jij werkt.",
+        "link": "Bekijk AI Venture"
+      }
+    ]
   }
 }

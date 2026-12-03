@@ -62,6 +62,12 @@ All colors MUST be HSL.
     --section-yellow: 62 72% 79%;
     --section-yellow-foreground: 0 0% 7%;
 
+    /* Venture accents (derived from the brand palette) */
+    --venture-brand: 280 85% 60%;
+    --venture-web: 11 90% 55%;
+    --venture-app: 330 75% 55%;
+    --venture-ai: 250 70% 58%;
+
 
     --sidebar-background: 0 0% 98%;
 

@@ -43,6 +43,12 @@ export default {
           DEFAULT: "hsl(var(--section-yellow))",
           foreground: "hsl(var(--section-yellow-foreground))",
         },
+        venture: {
+          brand: "hsl(var(--venture-brand))",
+          web: "hsl(var(--venture-web))",
+          app: "hsl(var(--venture-app))",
+          ai: "hsl(var(--venture-ai))",
+        },
         plum: {
           DEFAULT: "hsl(var(--plum))",
           foreground: "hsl(var(--plum-foreground))",
