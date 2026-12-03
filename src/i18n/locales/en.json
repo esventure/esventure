@@ -19,7 +19,7 @@
     "eyebrow": "Digital studio for entrepreneurs",
     "titleStart": "You are the star of the show.",
     "titleHighlight": "",
-    "lead": "Es Venture is your digital point of contact. Looking for a logo and brand identity, want a website made, an app built or AI put to smart use in your business? I think along with you and handle it from A to Z. With the best value for money, because good digital work should be there for every entrepreneur.",
+    "lead": "Es Venture is your digital go-to. A logo, a website, an app or AI that actually does something for you. I think along, I build it and I handle the rest. At a fair price, because good digital work isn't just for the big players.",
     "ctaPrimary": "See the work",
     "ctaSecondary": "Start a project",
     "portraitAlt": "Me, founder of Es Venture"
@@ -624,35 +624,35 @@
   },
   "ventures": {
     "eyebrow": "Ventures",
-    "title": "Four ways to move your business forward",
-    "lead": "A brand, a website, an app or AI. You choose what you need now. I take care of the rest.",
-    "unsure": "Not sure where to start?",
+    "title": "Four ways to give your business a push",
+    "lead": "A brand, a website, an app or AI. You pick what you need now. I make it happen.",
+    "unsure": "No idea where to start? That's fine.",
     "cta": "Book a free intro call",
-    "comingSoon": "More about this Venture is coming soon.",
+    "comingSoon": "Still being built. Check back soon.",
     "back": "Back to Ventures",
     "items": [
       {
         "name": "Brand Venture",
-        "bold": "Get a logo and brand identity made.",
-        "text": "Colours, typography and tone of voice in one brandbook.",
+        "bold": "A logo and identity that are truly yours.",
+        "text": "Colours, type and tone together in one brandbook. So you look like the same business everywhere.",
         "link": "View Brand Venture"
       },
       {
         "name": "Web Venture",
-        "bold": "Get a website made or improved.",
-        "text": "Design, build and findability in Google and AI search engines.",
+        "bold": "A website that shows what you do.",
+        "text": "Design, build and getting found. In Google and in AI search.",
         "link": "View Web Venture"
       },
       {
         "name": "App Venture",
-        "bold": "Get an app or tool built.",
-        "text": "For processes that now live in Excel and loose emails.",
+        "bold": "An app or tool made to fit.",
+        "text": "For everything still floating around in Excel and loose emails.",
         "link": "View App Venture"
       },
       {
         "name": "AI Venture",
-        "bold": "Put AI to work in your business.",
-        "text": "Agents and automations that fit how you work.",
+        "bold": "AI that actually pitches in.",
+        "text": "Agents and automations that fit the way you already work.",
         "link": "View AI Venture"
       }
     ]

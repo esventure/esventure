@@ -19,7 +19,7 @@
     "eyebrow": "Digitale studio voor ondernemers",
     "titleStart": "Jij bent de ster van de show.",
     "titleHighlight": "",
-    "lead": "Es Venture is je digitale aanspreekpunt. Zoek je een logo en huisstijl, wil je een website laten maken, een app laten bouwen of AI slim inzetten in je bedrijf? Ik denk met je mee en regel het van A tot Z. Met de beste prijs-kwaliteitverhouding, want goede digitale oplossingen horen er voor iedere ondernemer te zijn.",
+    "lead": "Es Venture is je digitale aanspreekpunt. Een logo, een website, een app of AI die echt iets voor je doet. Ik denk mee, ik bouw het en ik regel de rest. Voor een eerlijke prijs, want goed digitaal werk is niet alleen voor de grote jongens.",
     "ctaPrimary": "Mijn werk",
     "ctaSecondary": "Start een project",
     "portraitAlt": "Ik, oprichter van Es Venture"
@@ -624,35 +624,35 @@
   },
   "ventures": {
     "eyebrow": "Ventures",
-    "title": "Vier manieren om je bedrijf verder te brengen",
-    "lead": "Een merk, een website, een app of AI. Je kiest wat je nu nodig hebt. Ik regel de rest.",
-    "unsure": "Weet je niet waar je moet beginnen?",
+    "title": "Vier manieren om je bedrijf een zet te geven",
+    "lead": "Een merk, een website, een app of AI. Jij kiest wat nu nodig is. Ik zorg dat het er komt.",
+    "unsure": "Geen idee waar je moet beginnen? Prima.",
     "cta": "Plan een gratis kennismaking",
-    "comingSoon": "Hier komt binnenkort meer over deze Venture.",
+    "comingSoon": "Hier wordt nog aan gebouwd. Kom snel terug.",
     "back": "Terug naar Ventures",
     "items": [
       {
         "name": "Brand Venture",
-        "bold": "Logo en huisstijl laten maken.",
-        "text": "Kleuren, typografie en tone of voice in één brandbook.",
+        "bold": "Een logo en huisstijl die echt van jou zijn.",
+        "text": "Kleuren, letters en toon samen in één brandbook. Zo zie je overal hetzelfde bedrijf.",
         "link": "Bekijk Brand Venture"
       },
       {
         "name": "Web Venture",
-        "bold": "Website laten maken of verbeteren.",
-        "text": "Design, bouw en vindbaarheid in Google en AI-zoekmachines.",
+        "bold": "Een website die laat zien wat je doet.",
+        "text": "Ontwerp, bouw en goed gevonden worden. In Google en in AI-zoekmachines.",
         "link": "Bekijk Web Venture"
       },
       {
         "name": "App Venture",
-        "bold": "App of tool laten bouwen.",
-        "text": "Voor processen die nu in Excel en losse mails zitten.",
+        "bold": "Een app of tool op maat.",
+        "text": "Voor alles wat nu nog in Excel en losse mailtjes rondzwerft.",
         "link": "Bekijk App Venture"
       },
       {
         "name": "AI Venture",
-        "bold": "AI inzetten in je bedrijf.",
-        "text": "Agents en automatiseringen die passen bij hoe jij werkt.",
+        "bold": "AI die écht meewerkt in je bedrijf.",
+        "text": "Agents en automatiseringen die passen bij hoe jij al werkt.",
         "link": "Bekijk AI Venture"
       }
     ]
