@@ -1,14 +1,16 @@
 {
   "meta": {
-    "title": "Es Venture: digital studio for entrepreneurs"
+    "title": "Es Venture: digital studio for entrepreneurs",
+    "description": "Your digital point of contact for brand, website, app and AI. I think it through and handle it, from first idea to launch. For small businesses and SMEs."
   },
   "nav": {
     "work": "Work",
     "services": "Services",
     "studio": "Studio",
-    "startProject": "Start a project",
+    "startProject": "Let’s meet",
     "tagline": "Digital studio for entrepreneurs",
-    "ventures": "Ventures"
+    "ventures": "Ventures",
+    "approach": "Approach"
   },
   "language": {
     "switchTo": "Switch language",
@@ -16,13 +18,14 @@
     "nl": "NL"
   },
   "hero": {
-    "eyebrow": "Digital studio for entrepreneurs",
-    "titleStart": "You are the star of the show.",
-    "titleHighlight": "",
-    "lead": "Es Venture is your digital go-to. A logo, a website, an app or AI that actually does something for you. I think along, I build it and I handle the rest. At a fair price, because good digital work isn't just for the big players.",
-    "ctaPrimary": "See the work",
-    "ctaSecondary": "Start a project",
-    "portraitAlt": "Me, founder of Es Venture"
+    "eyebrow": "Es Venture · Digital studio for entrepreneurs",
+    "titleStart": "Your digital",
+    "titleHighlight": "go-to.",
+    "lead": "A brand that fits you. A website that works for you. Or an app or AI that takes work off your hands. I think it through with you and handle it, from first idea to launch.",
+    "ctaPrimary": "Explore the Ventures",
+    "ctaSecondary": "Book an intro call",
+    "portraitAlt": "Me, founder of Es Venture",
+    "audience": "For small businesses and SMEs. No in-house IT or marketing team? You’re in the right place."
   },
   "whenToCallMe": {
     "title": "When to Call Me",
@@ -188,7 +191,7 @@
     "ctaCall": "Book a call"
   },
   "footer": {
-    "tagline": "Creative digital studio for entrepreneurs. Brands, websites and prototypes, built directly with you.",
+    "tagline": "Your digital go-to. For your brand, website, app and AI. Beyond launch, too.",
     "getInTouch": "Get in touch",
     "more": "More",
     "linkedin": "LinkedIn - Esther Woerdman",
@@ -236,8 +239,8 @@
   },
   "work": {
     "eyebrow": "SELECTED WORK",
-    "title": "Different people. Different ideas. Nothing off the shelf.",
-    "lead": "Three projects that look nothing like each other. That is the point.",
+    "title": "More than a good story.",
+    "lead": "Here’s what I make. For businesses with their own character, and ideas worth trying before a bigger investment.",
     "cue": "See the project",
     "archiveTitle": "More things made clear, useful and real",
     "clientLabel": "Client",
@@ -351,20 +354,17 @@
     ]
   },
   "studio": {
-    "eyebrow": "THE STUDIO",
-    "title": "Small on purpose. Serious about the work.",
+    "eyebrow": "NICE TO MEET YOU, ESTHER",
+    "title": "Small team. Fully involved.",
     "paragraphs": [
-      "I'm Esther. I spent years working on digital projects inside companies. Booking systems, platforms, migrations. My job was making sure the thing actually got finished, with all the parties that come with it. I still do that work as a Digital Delivery Manager.",
-      "What struck me there: the longer a project ran, the further it drifted from what it was actually about. Months of documents, and only at the very end something to look at. While what I love most is exactly that. Putting what lives in someone's head onto a screen, so you can react to it together.",
-      "That's why Es Venture exists. Here I work small and fast, with entrepreneurs who are the face of their own business. No steering committee, no months-long tracks. You sit with the person who actually makes it.",
-      "Here's how it goes: we start with a conversation in which I probably ask too much. How do your customers talk about you, what are you secretly proud of, which competitor's website annoys you and why exactly. Almost always, that's where the idea comes out that the rest will lean on.",
-      "Then you see something fast. A design, or a prototype you can really click through. Often you won't like it at first, and that's fine. That's how we find out what it should become. After that I can spend hours on a single detail. A button that doesn't feel quite right, a colour that's slightly off. That's the best part.",
-      "My best ideas rarely come at my desk, by the way. Usually while running along the Westerpark.",
-      "If a project needs a photographer, developer or copywriter, I bring in someone I have known for years. You keep one point of contact."
+      "I’m Esther. For years, I made sure digital projects inside companies actually got finished. From booking systems to platforms. I know what it takes, and what you can skip.",
+      "With Es Venture, I bring that experience to small businesses and SMEs. You don’t need your own digital team to get good digital work made.",
+      "You work directly with me. Need a photographer, developer or copywriter? I bring them in. You keep one point of contact, even when more people work behind the scenes.",
+      "Once everything is live, I don’t disappear. I stay your sounding board for what comes next. My best ideas usually arrive while running through the Westerpark, by the way."
     ],
-    "link": "Tell me what you want to make",
+    "link": "Let’s meet",
     "portraitAlt": "Me at work",
-    "tag": "Solo fixer"
+    "tag": "Your digital go-to"
   },
   "start": {
     "eyebrow": "HOW I START",
@@ -392,10 +392,10 @@
     "copy": "From founders starting out to large organisations."
   },
   "finalCta": {
-    "title": "Ready for an Es Venture?",
-    "copy": "Tell me what you want to make. I will tell you the clearest route to get there.",
-    "primary": "Start a project",
-    "secondary": "Book a 20-minute call"
+    "title": "What can I take off your plate?",
+    "copy": "You don’t need a plan yet. Tell me what’s getting in the way or what you want to make. I’ll think it through with you and give you an honest first step.",
+    "primary": "Book a free intro call",
+    "secondary": "Tell me your idea"
   },
   "startPage": {
     "eyebrow": "START A PROJECT",
@@ -624,36 +624,89 @@
   },
   "ventures": {
     "eyebrow": "Ventures",
-    "title": "Four ways to give your business a push",
-    "lead": "A brand, a website, an app or AI. You pick what you need now. I make it happen.",
-    "unsure": "No idea where to start? That's fine.",
+    "title": "Four ways to take your business further",
+    "lead": "A brand, a website, an app or AI. You choose what you need right now. I handle the rest.",
+    "unsure": "Not sure where to start?",
     "cta": "Book a free intro call",
     "comingSoon": "Still being built. Check back soon.",
     "back": "Back to Ventures",
     "items": [
       {
         "name": "Brand Venture",
-        "bold": "A logo and identity that are truly yours.",
-        "text": "Colours, type and tone together in one brandbook. So you look like the same business everywhere.",
+        "bold": "A brand that feels right. Everywhere.",
+        "text": "Logo, colours, typography and your own voice. Together in an online brandbook.",
         "link": "View Brand Venture"
       },
       {
         "name": "Web Venture",
-        "bold": "A website that shows what you do.",
-        "text": "Design, build and getting found. In Google and in AI search.",
+        "bold": "A website that works for you.",
+        "text": "Design, build and visibility in Google and AI search. For new and existing sites.",
         "link": "View Web Venture"
       },
       {
         "name": "App Venture",
-        "bold": "An app or tool made to fit.",
-        "text": "For everything still floating around in Excel and loose emails.",
+        "bold": "Your own app or tool.",
+        "text": "A client portal, booking system or internal tool. Built around how you work.",
         "link": "View App Venture"
       },
       {
         "name": "AI Venture",
-        "bold": "AI that actually pitches in.",
-        "text": "Agents and automations that fit the way you already work.",
+        "bold": "Less busywork. More time.",
+        "text": "Agents and automations that fit your business. No hype, just something that works.",
         "link": "View AI Venture"
+      }
+    ],
+    "metaTitle": "Ventures: brand, website, app and AI | Es Venture",
+    "overview": "All Ventures"
+  },
+  "working": {
+    "eyebrow": "HOW I WORK",
+    "title": "No big production. Just well handled.",
+    "lead": "Good digital work isn’t just for businesses with big budgets. I find the route that fits yours. Sometimes that means building something new. Sometimes improving what’s already there is enough.",
+    "items": [
+      {
+        "title": "Honest advice",
+        "text": "I’ll tell you when you don’t need something. A good decision matters more than a bigger job."
+      },
+      {
+        "title": "Start small",
+        "text": "First, a conversation. Then we tackle what makes the biggest difference. You’ll see something to react to early on."
+      },
+      {
+        "title": "One point of contact",
+        "text": "I keep track and bring in a specialist when needed. You don’t have to manage a team."
+      },
+      {
+        "title": "Beyond launch",
+        "text": "Your business keeps changing. I stay available to think things through, make adjustments and build what comes next."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "GOOD TO KNOW",
+    "title": "You might be wondering…",
+    "items": [
+      {
+        "question": "Do I need to know exactly what I need?",
+        "answer": "No. An idea or a problem is enough. In a free intro call, we look at what’s happening and where it makes sense to start."
+      },
+      {
+        "question": "Can you improve what I already have?",
+        "answer": "Absolutely. A new logo, website or tool isn’t always necessary. I look at what’s already there before suggesting something new."
+      },
+      {
+        "question": "How will I know what it costs?",
+        "answer": "I agree the price with you upfront, based on what you need. If the work changes, we discuss that before I carry on. You can also request an initial plan and price range on Start a project."
+      },
+      {
+        "question": "Will you still be there after launch?",
+        "answer": "Yes. I stay your digital point of contact. We agree maintenance, changes or the next step together."
+      },
+      {
+        "question": "Can you review my existing website?",
+        "answer": "Yes. I give you an honest review with specific improvements. Fixed price: €195, excluding VAT. You don’t have to commission a new website.",
+        "link": "Go to Web Venture",
+        "to": "/ventures/web"
       }
     ]
   }

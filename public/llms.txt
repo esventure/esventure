@@ -1,14 +1,26 @@
 # Es Venture
 
-> Creative digital studio for entrepreneurs. Brands, websites and prototypes, shaped around what makes each business worth noticing.
+> Digitale studio voor ondernemers. Je digitale aanspreekpunt voor merk, website, app en AI.
 
-Ik maak merken, websites en prototypes die laten zien wat jouw bedrijf anders maakt. Selected work includes Dennis Gerrits, Studio Ingrid de Reuver and HAP.
+Es Venture is er voor kleine ondernemers en MKB zonder eigen IT- of marketingafdeling. Esther Woerdman geeft eerlijk advies, maakt en bouwt, betrekt specialisten en blijft ook na livegang aanspreekpunt.
 
-## Pages
+## Ventures
 
-- [Home](/): Creative digital studio positioning, selected work, services, studio information and contact.
-- [Start a project](/start-a-project): Project enquiry form.
-- [Dennis Gerrits case](/work/dennis-gerrits): Identity and website case story.
-- [Studio Ingrid de Reuver case](/work/studio-ingrid-de-reuver): Identity and website case story.
-- [HAP case](/work/hap): UX and prototype case story.
-- [Privacy Policy](/privacy): Data handling and privacy terms.
+- [Alle Ventures](/ventures): Vier gelijkwaardige ingangen; je kiest wat je nu nodig hebt.
+- [Brand Venture](/ventures/brand): Logo, huisstijl en online brandbook. Vanaf €1.250.
+- [Web Venture](/ventures/web): Websiteontwerp, bouw, SEO en AI-vindbaarheid. Vanaf €1.950. Brand + Web vanaf €2.950. Websitereview €195.
+- [App Venture](/ventures/app): Klikbaar prototype vanaf €1.500; werkende webapp vanaf €4.500.
+- [AI Venture](/ventures/ai): AI-check €495; eerste automatisering vanaf €2.500.
+
+Alle bedragen zijn exclusief btw. De definitieve projectprijs wordt vooraf afgesproken.
+
+## Werk en contact
+
+- [Home](/): Ventures, voorbeeldwerk, werkwijze, Esther en veelgestelde vragen.
+- [Start een project](/start-a-project): Plan met prijsindicatie en contactformulier.
+- [Dennis Gerrits](/work/dennis-gerrits): Merk, brandbook en website.
+- [Studio Ingrid de Reuver](/work/studio-ingrid-de-reuver): Merk- en websiterichting.
+- [HAP](/work/hap): UX en klikbaar prototype, geen afgeronde productie-app.
+- [Privacybeleid](/privacy)
+
+Contact: esther@esventure.nl. Nederlands is de standaard; Engels blijft beschikbaar.

@@ -8,4 +8,14 @@
 - [x] Werk metadata, Service JSON-LD, sitemap en prerendering voor vier Venture-routes bij.
 - [x] Controleer de vier pagina's op desktop en mobiel.
 - [x] Vul de Web-, App- en AI Venture-pagina's met echte content in NL en EN.
-- [ ] Zet vanafprijzen op Web, App en AI Venture (wacht op Esther).
+- [x] Zet de bevestigde vanafprijzen op Web, App en AI Venture.
+
+## Nieuwe richting Es Venture
+
+- [x] Positioneer de homepage als digitaal aanspreekpunt voor kleine ondernemers en MKB.
+- [x] Geef de vier Ventures gelijke ruimte en voeg een overzichtspagina toe.
+- [x] Werk alle Venture-pagina’s bij volgens het nieuwe overzicht, in NL en EN.
+- [x] Voeg werkwijze, nazorg en veelgestelde vragen toe; werk metadata en navigatie bij.
+- [x] Controleer navigatie, taalwissel, beelden en mobiele weergave.
+- [x] Esther bevestigde voorstelprijzen: toon de bedragen exclusief btw.
+- [x] Voeg Web €1.950, prototype €1.500, webapp €4.500, AI-check €495, automatisering €2.500 en review €195 toe met prijstests.

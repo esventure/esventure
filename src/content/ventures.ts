@@ -28,10 +28,13 @@ export interface VentureLocalizedContent {
   steps?: VentureStep[];
   cases?: VentureCase[];
   price?: string;
+  offers?: { label: string; amount: number; starting: boolean }[];
+  examples?: { title: string; description: string }[];
+  review?: { text: string; cta: string; amount: number };
   next?: {
     text: string;
     label: string;
-    slug: VentureSlug;
+    slug?: VentureSlug;
   };
   closing?: {
     question: string;
@@ -55,6 +58,8 @@ export const venturePageCopy: Record<VentureLanguage, {
   caseLink: string;
   priceTitle: string;
   nextTitle: string;
+  vat: string;
+  examplesTitle: string;
 }> = {
   nl: {
     back: "Terug naar Ventures",
@@ -64,7 +69,9 @@ export const venturePageCopy: Record<VentureLanguage, {
     casesTitle: "Voorbeeldwerk",
     caseLink: "Bekijk de case",
     priceTitle: "Prijsindicatie",
-    nextTitle: "Volgende Venture",
+    nextTitle: "Ook iets voor jou?",
+    vat: "Alle bedragen zijn exclusief btw. De prijs voor jouw project spreken we vooraf af.",
+    examplesTitle: "Wat AI voor je kan doen",
   },
   en: {
     back: "Back to Ventures",
@@ -74,7 +81,9 @@ export const venturePageCopy: Record<VentureLanguage, {
     casesTitle: "Selected work",
     caseLink: "View the case",
     priceTitle: "Price indication",
-    nextTitle: "Next Venture",
+    nextTitle: "Something else you need?",
+    vat: "All prices exclude VAT. We agree the price for your project upfront.",
+    examplesTitle: "What AI could do for you",
   },
 };
 
@@ -88,6 +97,18 @@ export const ventures: VentureDefinition[] = [
       title: "Brand Venture",
       promise: "Een merk dat klopt. Overal.",
       subtext: "Ik leg je merk vast in één online brandbook. Zo voelen je website, socials en offertes altijd als hetzelfde bedrijf.",
+      offers: [
+        {
+          "label": "Brand Venture",
+          "amount": 1250,
+          "starting": true
+        },
+        {
+          "label": "Brand + Web Venture",
+          "amount": 2950,
+          "starting": true
+        }
+      ],
       cta: "Plan een kennismaking",
       painPoints: [
         "Je logo is ooit snel gemaakt en past niet meer bij wie je nu bent.",
@@ -149,6 +170,18 @@ export const ventures: VentureDefinition[] = [
       title: "Brand Venture",
       promise: "A brand that feels right. Everywhere.",
       subtext: "I bring your brand together in one online brandbook. So your website, socials and proposals always feel like the same business.",
+      offers: [
+        {
+          "label": "Brand Venture",
+          "amount": 1250,
+          "starting": true
+        },
+        {
+          "label": "Brand + Web Venture",
+          "amount": 2950,
+          "starting": true
+        }
+      ],
       cta: "Book an intro call",
       painPoints: [
         "Your logo was made in a hurry and no longer fits who you are today.",
@@ -209,42 +242,61 @@ export const ventures: VentureDefinition[] = [
     slug: "web",
     accent: "web",
     nl: {
-      metaTitle: "Web Venture: website laten maken of verbeteren | Es Venture",
-      metaDescription: "Een website die laat zien wat je doet. Ontwerp, bouw en vindbaarheid in Google en AI-zoekmachines voor ondernemers.",
+      metaTitle: "Web Venture: website laten maken | Es Venture",
+      metaDescription: "Een website die gevonden wordt in Google en AI-zoekmachines. Ontwerp, bouw en SEO in één traject voor ondernemers en MKB.",
       title: "Web Venture",
-      promise: "Een website die laat zien wat je doet.",
-      subtext: "Ontwerp, bouw en goed gevonden worden. In Google en in AI-zoekmachines.",
+      promise: "Een website die voor je werkt.",
+      subtext: "Van ontwerp tot livegang. Ik bouw een site die laat zien wat je doet, en help je gevonden worden in Google en AI-zoekmachines.",
+      price: "Vanaf €1.950. Samen met Brand Venture vanaf €2.950.",
+      offers: [
+        {
+          "label": "Web Venture",
+          "amount": 1950,
+          "starting": true
+        },
+        {
+          "label": "Brand + Web Venture",
+          "amount": 2950,
+          "starting": true
+        }
+      ],
+      review: {
+        "text": "Heb je al een website, maar twijfel je of hij goed werkt? Ik geef je een eerlijke review met concrete verbeterpunten. Vaste prijs: €195, exclusief btw.",
+        "cta": "Vraag een review aan",
+        "amount": 195
+      },
       cta: "Plan een kennismaking",
       painPoints: [
-        "Je site zegt niets meer over wie je nu bent.",
-        "Bezoekers lezen één scherm en vertrekken.",
-        "Je bent niet te vinden. Niet in Google, niet in AI-antwoorden.",
+        "Je website is verouderd en je deelt de link liever niet.",
+        "Je hebt een mooie site, maar niemand vindt hem.",
+        "Elke kleine aanpassing kost je een mail en een week wachten."
       ],
       deliverables: [
-        "Een website die klopt met je merk, van eerste scherm tot voetnoot",
-        "Een structuur die in één scherm uitlegt wat je aanbiedt",
-        "Routes naar contact, boeking of bestelling",
-        "Snelle techniek die goed werkt op telefoon en desktop",
-        "Titels, teksten en data die Google en AI-zoekmachines kunnen lezen",
-        "Een live site op je eigen domein, met alle bestanden erbij",
+        "Een ontwerp dat past bij je merk",
+        "Bouw in WordPress of op maat, afhankelijk van wat je nodig hebt",
+        "Een snelle website die ook op je telefoon goed werkt",
+        "Een goede basis voor Google: structuur, paginatitels en sitemap",
+        "Teksten en informatie die ook AI-zoekmachines kunnen lezen",
+        "Google Search Console en Analytics ingericht met aandacht voor privacy",
+        "Uitleg zodat je zelf teksten en foto’s kunt aanpassen"
       ],
       steps: [
         {
-          title: "Kennismaking",
-          description: "Wat je doet, wie je klant is en wat de site voor je moet doen.",
+          "title": "Kennismaking",
+          "description": "Je doelen, je klanten en wat de site voor je moet doen."
         },
         {
-          title: "Richting",
-          description: "Ik zet de structuur en de stijl op een rij. Jij kiest wat bij je past.",
+          "title": "Ontwerp",
+          "description": "Ik ontwerp de belangrijkste pagina’s. Jij kijkt mee en geeft feedback."
         },
         {
-          title: "Bouw",
-          description: "Ik ontwerp en bouw de site, van eerste scherm tot contactformulier.",
+          "title": "Bouw",
+          "description": "Ik bouw de site, vul de inhoud en test of alles werkt."
         },
         {
-          title: "Lancering",
-          description: "De site gaat live op je eigen domein, met alles wat erbij hoort.",
-        },
+          "title": "Livegang",
+          "description": "Domein, vindbaarheid en metingen geregeld. Je site staat online."
+        }
       ],
       cases: [
         {
@@ -259,52 +311,71 @@ export const ventures: VentureDefinition[] = [
         },
       ],
       next: {
-        text: "Je site staat. Nu iets dat je dagelijkse werk makkelijker maakt.",
-        label: "Naar App Venture",
-        slug: "app",
+        "text": "Je site draait. Wil je klanten ook laten boeken of inloggen?",
+        "label": "Naar App Venture",
+        "slug": "app"
       },
       closing: {
-        question: "Klaar voor een website die klopt?",
-        cta: "Plan een kennismaking",
+        "question": "Klaar voor een site die werkt?",
+        "cta": "Plan een kennismaking"
       },
     },
     en: {
-      metaTitle: "Web Venture: website design and improvement | Es Venture",
-      metaDescription: "A website that shows what you do. Design, development and visibility in Google and AI search for entrepreneurs.",
+      metaTitle: "Web Venture: website design and development | Es Venture",
+      metaDescription: "A website people can find in Google and AI search. Design, build and SEO in one project for small businesses and SMEs.",
       title: "Web Venture",
-      promise: "A website that shows what you do.",
-      subtext: "Design, build and getting found. In Google and in AI search.",
+      promise: "A website that works for you.",
+      subtext: "From design to launch. I build a site that shows what you do and help you get found in Google and AI search.",
+      price: "From €1,950. Together with Brand Venture from €2,950.",
+      offers: [
+        {
+          "label": "Web Venture",
+          "amount": 1950,
+          "starting": true
+        },
+        {
+          "label": "Brand + Web Venture",
+          "amount": 2950,
+          "starting": true
+        }
+      ],
+      review: {
+        "text": "Already have a website, but not sure it’s working well? I give you an honest review with specific improvements. Fixed price: €195, excluding VAT.",
+        "cta": "Request a review",
+        "amount": 195
+      },
       cta: "Book an intro call",
       painPoints: [
-        "Your site no longer says who you are today.",
-        "Visitors read one screen and leave.",
-        "You are nowhere to find. Not in Google, not in AI answers.",
+        "Your website is outdated and you’d rather not share the link.",
+        "You have a good-looking site, but nobody finds it.",
+        "Every small change takes an email and a week of waiting."
       ],
       deliverables: [
-        "A website that matches your brand, from first screen to footer",
-        "A structure that explains what you offer in one screen",
-        "Routes to contact, booking or ordering",
-        "Fast tech that works well on phone and desktop",
-        "Titles, texts and data Google and AI search can read",
-        "A live site on your own domain, with every file included",
+        "A design that fits your brand",
+        "WordPress or a custom build, depending on what you need",
+        "A fast website that works well on your phone too",
+        "A good foundation for Google: structure, page titles and sitemap",
+        "Content and information AI search engines can read too",
+        "Google Search Console and Analytics set up with privacy in mind",
+        "Guidance so you can change your own text and photos"
       ],
       steps: [
         {
-          title: "Intro call",
-          description: "What you do, who your customer is and what the site should do for you.",
+          "title": "Intro call",
+          "description": "Your goals, your customers and what the site needs to do."
         },
         {
-          title: "Direction",
-          description: "I lay out the structure and the style. You choose what feels right.",
+          "title": "Design",
+          "description": "I design the main pages. You take a look and give feedback."
         },
         {
-          title: "Build",
-          description: "I design and build the site, from first screen to contact form.",
+          "title": "Build",
+          "description": "I build the site, add the content and test that everything works."
         },
         {
-          title: "Launch",
-          description: "The site goes live on your own domain, with everything that comes with it.",
-        },
+          "title": "Launch",
+          "description": "Domain, search basics and measurement sorted. Your site is online."
+        }
       ],
       cases: [
         {
@@ -319,13 +390,13 @@ export const ventures: VentureDefinition[] = [
         },
       ],
       next: {
-        text: "Your site is up. Now something that makes daily work easier.",
-        label: "Go to App Venture",
-        slug: "app",
+        "text": "Your site is up. Want customers to book or sign in too?",
+        "label": "Go to App Venture",
+        "slug": "app"
       },
       closing: {
-        question: "Ready for a website that shows what you do?",
-        cta: "Book an intro call",
+        "question": "Ready for a site that works?",
+        "cta": "Book an intro call"
       },
     },
   },
@@ -333,111 +404,139 @@ export const ventures: VentureDefinition[] = [
     slug: "app",
     accent: "app",
     nl: {
-      metaTitle: "App Venture: app of tool laten bouwen | Es Venture",
-      metaDescription: "Een app of tool op maat voor ondernemers. Voor processen die nu nog in Excel en losse mails zitten.",
+      metaTitle: "App Venture: eigen app of tool laten bouwen | Es Venture",
+      metaDescription: "Een klantportaal, boekingssysteem of interne tool. Van idee tot werkend product, zonder groot IT-traject.",
       title: "App Venture",
-      promise: "Een app of tool op maat.",
-      subtext: "Voor alles wat nu nog in Excel en losse mailtjes rondzwerft.",
-      cta: "Plan een kennismaking",
+      promise: "Je eigen tool. Voor hoe jij werkt.",
+      subtext: "Een klantportaal, boekingssysteem of interne tool. Ik breng je van idee naar een werkend product, zonder groot IT-traject.",
+      price: "Klikbaar prototype vanaf €1.500. Werkende webapp vanaf €4.500.",
+      offers: [
+        {
+          "label": "Klikbaar prototype",
+          "amount": 1500,
+          "starting": true
+        },
+        {
+          "label": "Werkende webapp",
+          "amount": 4500,
+          "starting": true
+        }
+      ],
+      cta: "Bespreek je idee",
       painPoints: [
-        "Je werk loopt vast op losse sheetjes, mailtjes en geheugen.",
-        "Iedere dag dezelfde handelingen, met de hand gedaan.",
-        "Je hebt een idee voor een app, maar weet niet waar je begint.",
+        "Je proces zit in Excel, WhatsApp en losse mails.",
+        "Standaardsoftware doet net niet wat jij nodig hebt.",
+        "Je hebt een idee voor een app, maar geen idee waar je begint."
       ],
       deliverables: [
-        "Een scherp concept: wat de tool doet en voor wie",
-        "De kernjourney van de gebruiker uitgetekend",
-        "Wireframes en een visuele interfacerichting",
-        "Een klikbaar prototype dat je zelf kunt testen",
-        "Een bouwroute die je kunt voorleggen aan een ontwikkelaar",
+        "Een afgebakend plan: wat bouw ik eerst, wat kan later",
+        "Een klikbaar ontwerp voordat ik ga bouwen",
+        "Een werkende webapp voor mobiel en desktop",
+        "Koppelingen met je bestaande tools, zoals je agenda of betalingen",
+        "Hosting en livegang geregeld",
+        "Onderhoud en doorontwikkeling als je dat wilt"
       ],
       steps: [
         {
-          title: "Kennismaking",
-          description: "Waar het vastloopt en wat de tool voor je moet doen.",
+          "title": "Idee aanscherpen",
+          "description": "Welk probleem moet de app aanpakken, en voor wie? Ik bepaal samen met jou de eerste versie."
         },
         {
-          title: "Concept",
-          description: "Ik scherp het idee aan: voor wie, welke kern, welke route.",
+          "title": "Ontwerp",
+          "description": "Je klikt door het ontwerp voordat ik bouw. Zo kun je vroeg bijsturen."
         },
         {
-          title: "Ontwerp",
-          description: "Wireframes en een visuele richting, zodat je ziet hoe het werkt.",
+          "title": "Bouw",
+          "description": "Ik bouw in korte rondes. Je ziet elke week de voortgang."
         },
         {
-          title: "Prototype",
-          description: "Je krijgt een klikbaar prototype dat je zelf kunt testen.",
-        },
+          "title": "Livegang",
+          "description": "Ik zet de app online en laat je zien hoe je ermee werkt."
+        }
       ],
       cases: [
         {
-          name: "HAP",
-          slug: "hap",
-          description: "Van een los receptidee naar een klikbaar prototype dat je op je telefoon kunt testen.",
-        },
+          "name": "HAP",
+          "slug": "hap",
+          "description": "Een klikbaar prototype voor een recepten-app. Eerst de belangrijkste stappen zien en proberen, vóór een grotere investering in de bouw."
+        }
       ],
       next: {
-        text: "Een tool die werkt, wordt nog sterker met AI erin.",
-        label: "Naar AI Venture",
-        slug: "ai",
+        "text": "Je tool draait. Laat AI het terugkerende werk overnemen.",
+        "label": "Naar AI Venture",
+        "slug": "ai"
       },
       closing: {
-        question: "Klaar om je eigen tool te bouwen?",
-        cta: "Plan een kennismaking",
+        "question": "Heb je een idee voor een app?",
+        "cta": "Bespreek je idee"
       },
     },
     en: {
-      metaTitle: "App Venture: custom app and tool development | Es Venture",
-      metaDescription: "A custom app or tool for entrepreneurs. For processes still scattered across Excel and separate emails.",
+      metaTitle: "App Venture: custom apps and tools | Es Venture",
+      metaDescription: "A client portal, booking system or internal tool. From idea to working product, without a big IT project.",
       title: "App Venture",
-      promise: "An app or tool made to fit.",
-      subtext: "For everything still floating around in Excel and loose emails.",
-      cta: "Book an intro call",
+      promise: "Your own tool. Built for how you work.",
+      subtext: "A client portal, booking system or internal tool. I take you from idea to working product, without a big IT project.",
+      price: "Clickable prototype from €1,500. Working web app from €4,500.",
+      offers: [
+        {
+          "label": "Clickable prototype",
+          "amount": 1500,
+          "starting": true
+        },
+        {
+          "label": "Working web app",
+          "amount": 4500,
+          "starting": true
+        }
+      ],
+      cta: "Discuss your idea",
       painPoints: [
-        "Your work runs on loose spreadsheets, emails and memory.",
-        "The same tasks every day, done by hand.",
-        "You have an app idea but no idea where to start.",
+        "Your process lives in Excel, WhatsApp and separate emails.",
+        "Off-the-shelf software doesn’t quite do what you need.",
+        "You have an app idea, but no idea where to start."
       ],
       deliverables: [
-        "A sharp concept: what the tool does and for whom",
-        "The core journey drawn out from start to finish",
-        "Wireframes and a visual interface direction",
-        "A clickable prototype you can test yourself",
-        "A build route you can hand to a developer",
+        "A focused plan: what to build first, what can wait",
+        "A clickable design before development starts",
+        "A working web app for mobile and desktop",
+        "Connections to your existing tools, such as your calendar or payments",
+        "Hosting and launch taken care of",
+        "Optional maintenance and further development"
       ],
       steps: [
         {
-          title: "Intro call",
-          description: "Where things get stuck and what the tool should do for you.",
+          "title": "Sharpen the idea",
+          "description": "What problem should the app tackle, and for whom? I define the first version with you."
         },
         {
-          title: "Concept",
-          description: "I sharpen the idea: for whom, what core, which route.",
+          "title": "Design",
+          "description": "You click through the design before I build. That makes it easier to adjust early."
         },
         {
-          title: "Design",
-          description: "Wireframes and a visual direction, so you can see how it works.",
+          "title": "Build",
+          "description": "I build in short rounds. You see progress every week."
         },
         {
-          title: "Prototype",
-          description: "You get a clickable prototype you can test yourself.",
-        },
+          "title": "Launch",
+          "description": "I put the app online and show you how to work with it."
+        }
       ],
       cases: [
         {
-          name: "HAP",
-          slug: "hap",
-          description: "From a loose recipe idea to a clickable prototype you can test on your phone.",
-        },
+          "name": "HAP",
+          "slug": "hap",
+          "description": "A clickable prototype for a recipe app. See and try the main steps before a bigger investment in development."
+        }
       ],
       next: {
-        text: "A tool that works gets even better with AI inside.",
-        label: "Go to AI Venture",
-        slug: "ai",
+        "text": "Your tool is up. Let AI take care of the repetitive work.",
+        "label": "Go to AI Venture",
+        "slug": "ai"
       },
       closing: {
-        question: "Ready to build your own tool?",
-        cta: "Book an intro call",
+        "question": "Have an idea for an app?",
+        "cta": "Discuss your idea"
       },
     },
   },
@@ -445,97 +544,151 @@ export const ventures: VentureDefinition[] = [
     slug: "ai",
     accent: "ai",
     nl: {
-      metaTitle: "AI Venture: AI inzetten in je bedrijf | Es Venture",
-      metaDescription: "AI die echt meewerkt in je bedrijf. Agents en automatiseringen die passen bij hoe jij al werkt.",
+      metaTitle: "AI Venture: AI-agents en automatisering voor MKB | Es Venture",
+      metaDescription: "AI die echt werk uit handen neemt. Van AI-check tot werkende agents en automatiseringen in jouw bedrijf.",
       title: "AI Venture",
-      promise: "AI die écht meewerkt in je bedrijf.",
-      subtext: "Agents en automatiseringen die passen bij hoe jij al werkt.",
-      cta: "Plan een kennismaking",
+      promise: "AI die echt werk uit handen neemt.",
+      subtext: "Geen hype of losse experimenten. Ik bouw agents en automatiseringen die passen in hoe jouw bedrijf nu werkt.",
+      examples: [
+        {
+          "title": "Je mailbox, een stap voor",
+          "description": "Een agent die klantvragen sorteert en een conceptantwoord klaarzet. Jij controleert en verstuurt."
+        },
+        {
+          "title": "Van gesprek naar offerte",
+          "description": "Een tool die je gespreksnotities omzet naar een offertevoorstel. Jij houdt de laatste check."
+        },
+        {
+          "title": "Zoeken zonder spitten",
+          "description": "Een assistent waarmee je team in gewone taal zoekt in je eigen documenten."
+        }
+      ],
+      price: "AI-check: €495. Eerste automatisering vanaf €2.500.",
+      offers: [
+        {
+          "label": "AI-check",
+          "amount": 495,
+          "starting": false
+        },
+        {
+          "label": "Eerste automatisering",
+          "amount": 2500,
+          "starting": true
+        }
+      ],
+      cta: "Plan een AI-check",
       painPoints: [
-        "Je hoort dat AI alles makkelijker maakt, maar snapt niet waar het bij jou past.",
-        "Je hebt een tool geprobeerd en na twee weken is er niets veranderd.",
-        "De handelingen die je elke dag doet, doen nog steeds jij.",
+        "Je weet dat AI iets kan betekenen, maar niet wat precies.",
+        "Je team is veel tijd kwijt aan mails, offertes en invoerwerk.",
+        "Je hebt ChatGPT geprobeerd, maar het is bij losse vragen gebleven."
       ],
       deliverables: [
-        "Een nuchtere kijk op waar AI bij jou iets oplevert en waar niet",
-        "Een lijstje met wat je zelf houdt en wat AI overneemt",
-        "Automatiseringen die handwerk uit je dag halen",
-        "Een agent die jouw eigen teksten, data en stijl gebruikt",
-        "Uitleg in gewone taal, zodat je weet wat er draait",
+        "Een AI-check: waar kan AI in jouw bedrijf het meeste werk overnemen",
+        "Een concreet plan met de eerste twee of drie toepassingen",
+        "Werkende AI-agents, bijvoorbeeld voor mail, offertes of klantvragen",
+        "Automatiseringen tussen je bestaande tools",
+        "Uitleg en instructie voor je team",
+        "Maandelijkse bijsturing als je dat wilt"
       ],
       steps: [
         {
-          title: "Kennismaking",
-          description: "We lopen je dagelijkse werk langs en zoeken waar het knelt.",
+          "title": "AI-check",
+          "description": "Ik bekijk je processen en kies samen met jou waar de grootste winst zit."
         },
         {
-          title: "Kans",
-          description: "Ik wijs uit waar AI je tijd oplevert en waar je het beter niet kunt gebruiken.",
+          "title": "Plan",
+          "description": "Per toepassing weet je wat het doet, wat het kost en wat je ervan kunt verwachten."
         },
         {
-          title: "Bouw",
-          description: "Ik zet de eerste automatisering of agent op, klein en werkend.",
+          "title": "Bouw en test",
+          "description": "Ik bouw en test met echte voorbeelden uit jouw praktijk."
         },
         {
-          title: "Overdracht",
-          description: "Je weet hoe je het gebruikt en hoe je het zelf aanpast.",
-        },
+          "title": "Aan de slag",
+          "description": "Je team gaat ermee werken. Ik kijk mee en stuur bij."
+        }
       ],
       next: {
-        text: "AI klinkt pas overtuigend met een merk dat klopt.",
-        label: "Naar Brand Venture",
-        slug: "brand",
+        "text": "Ook een merk, website of app nodig?",
+        "label": "Terug naar alle Ventures"
       },
       closing: {
-        question: "Klaar om AI aan het werk te zetten?",
-        cta: "Plan een kennismaking",
+        "question": "Benieuwd wat AI voor jou kan doen?",
+        "cta": "Plan een AI-check"
       },
     },
     en: {
-      metaTitle: "AI Venture: AI for your business | Es Venture",
-      metaDescription: "AI that genuinely helps your business. Agents and automations that fit the way you already work.",
+      metaTitle: "AI Venture: AI agents and automation for SMEs | Es Venture",
+      metaDescription: "AI that takes work off your hands. From an AI check to working agents and automations in your business.",
       title: "AI Venture",
-      promise: "AI that actually pitches in.",
-      subtext: "Agents and automations that fit the way you already work.",
-      cta: "Book an intro call",
+      promise: "AI that takes work off your hands.",
+      subtext: "No hype or disconnected experiments. I build agents and automations that fit the way your business works today.",
+      examples: [
+        {
+          "title": "One step ahead of your inbox",
+          "description": "An agent that sorts customer questions and prepares a draft reply. You review and send it."
+        },
+        {
+          "title": "From conversation to quote",
+          "description": "A tool that turns meeting notes into a draft quote. You keep the final check."
+        },
+        {
+          "title": "Find it without digging",
+          "description": "An assistant your team can ask about your own documents in everyday language."
+        }
+      ],
+      price: "AI check: €495. First automation from €2,500.",
+      offers: [
+        {
+          "label": "AI check",
+          "amount": 495,
+          "starting": false
+        },
+        {
+          "label": "First automation",
+          "amount": 2500,
+          "starting": true
+        }
+      ],
+      cta: "Book an AI check",
       painPoints: [
-        "You keep hearing AI makes everything easier, but not where it fits you.",
-        "You tried a tool and two weeks later nothing had changed.",
-        "The tasks you do every day are still done by you.",
+        "You know AI could help, but not with what exactly.",
+        "Your team spends too much time on emails, quotes and data entry.",
+        "You tried ChatGPT, but it stopped at the occasional question."
       ],
       deliverables: [
-        "A level-headed look at where AI saves you time and where it does not",
-        "A short list of what you keep and what AI takes over",
-        "Automations that remove handwork from your day",
-        "An agent that uses your own texts, data and style",
-        "An explanation in plain language, so you know what runs",
+        "An AI check: where AI could take the most work off your hands",
+        "A specific plan for the first two or three applications",
+        "Working AI agents, for example for emails, quotes or customer questions",
+        "Automations connecting your existing tools",
+        "Guidance and training for your team",
+        "Optional monthly adjustments"
       ],
       steps: [
         {
-          title: "Intro call",
-          description: "We walk through your daily work and look for what slows you down.",
+          "title": "AI check",
+          "description": "I look at your processes and choose the biggest opportunity with you."
         },
         {
-          title: "Opportunity",
-          description: "I show where AI saves you time and where you are better off without it.",
+          "title": "Plan",
+          "description": "For each application you know what it does, what it costs and what to expect."
         },
         {
-          title: "Build",
-          description: "I set up the first automation or agent, small and working.",
+          "title": "Build and test",
+          "description": "I build and test using real examples from your business."
         },
         {
-          title: "Handover",
-          description: "You know how to use it and how to adjust it yourself.",
-        },
+          "title": "Put it to work",
+          "description": "Your team starts using it. I follow along and make adjustments."
+        }
       ],
       next: {
-        text: "AI sounds convincing only with a brand that feels right.",
-        label: "Go to Brand Venture",
-        slug: "brand",
+        "text": "Need a brand, website or app too?",
+        "label": "Back to all Ventures"
       },
       closing: {
-        question: "Ready to put AI to work?",
-        cta: "Book an intro call",
+        "question": "Curious what AI could do for you?",
+        "cta": "Book an AI check"
       },
     },
   },

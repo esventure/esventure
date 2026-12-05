@@ -3,12 +3,14 @@ import { Link } from "react-router-dom";
 import { motion, useReducedMotion } from "framer-motion";
 import { Head } from "vite-react-ssg";
 import { useTranslation } from "react-i18next";
-import { AppWindow, ArrowRight, Globe, Palette, Sparkles } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
+import VentureGrid from "@/components/ventures/VentureGrid";
+import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 import Navigation from "@/components/Navigation";
 import CustomCursor from "@/components/CustomCursor";
 import CaseGrid from "@/components/work/CaseGrid";
-import { caseMedia, hostedAsset } from "@/components/work/caseMedia";
+import { hostedAsset } from "@/components/work/caseMedia";
 import { analytics } from "@/lib/analytics";
 import estherYellow from "@/assets/esther-yellow.jpg";
 import estherStudio from "@/assets/esther-studio.jpg";
@@ -32,13 +34,6 @@ const clients = [
   { src: landalLogo, alt: "Landal" },
 ];
 
-const ventureMeta = [
-  { slug: "brand", icon: Palette, text: "text-venture-brand", border: "border-t-venture-brand", iconBg: "bg-venture-brand/10" },
-  { slug: "web", icon: Globe, text: "text-venture-web", border: "border-t-venture-web", iconBg: "bg-venture-web/10" },
-  { slug: "app", icon: AppWindow, text: "text-venture-app", border: "border-t-venture-app", iconBg: "bg-venture-app/10" },
-  { slug: "ai", icon: Sparkles, text: "text-venture-ai", border: "border-t-venture-ai", iconBg: "bg-venture-ai/10" },
-];
-
 const Reveal = ({
   children,
   delay = 0,
@@ -53,7 +48,7 @@ const Reveal = ({
   return (
     <motion.div
       className={className}
-      initial={{ opacity: 0, y: 18 }}
+      initial={false}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-80px" }}
       transition={{ duration: 0.45, delay, ease: [0.22, 1, 0.36, 1] }}
@@ -64,7 +59,7 @@ const Reveal = ({
 };
 
 const Eyebrow = ({ children, className = "" }: { children: React.ReactNode; className?: string }) => (
-  <p className={`font-sans text-xs font-semibold uppercase tracking-[0.2em] ${className}`}>{children}</p>
+  <p className={`font-sans text-xs font-semibold uppercase tracking-normal ${className}`}>{children}</p>
 );
 
 type HeroPortraitProps = {
@@ -101,7 +96,8 @@ const Index = () => {
   const { t } = useTranslation();
   const reduce = useReducedMotion();
   React.useEffect(() => analytics.initScrollTracking(), []);
-  const ventures = t("ventures.items", { returnObjects: true }) as Array<{ name: string; bold: string; text: string; link: string }>;
+  const working = t("working.items", { returnObjects: true }) as Array<{ title: string; text: string }>;
+  const questions = t("faq.items", { returnObjects: true }) as Array<{ question: string; answer: string; link?: string; to?: string }>;
   const studioParagraphs = t("studio.paragraphs", { returnObjects: true }) as string[];
   const studioTitleRaw = t("studio.title") as string;
   const titleBreak = studioTitleRaw.indexOf(". ");
@@ -125,14 +121,14 @@ const Index = () => {
         <title>{t("meta.title")}</title>
         <meta
           name="description"
-          content={t("hero.lead")}
+          content={t("meta.description")}
         />
         <link rel="canonical" href="https://esventure.nl/" />
         <link rel="alternate" hrefLang="nl" href="https://esventure.nl/" />
         <link rel="alternate" hrefLang="en" href="https://esventure.nl/?lang=en" />
         <link rel="alternate" hrefLang="x-default" href="https://esventure.nl/" />
         <meta property="og:title" content={t("meta.title")} />
-        <meta property="og:description" content={t("hero.lead")} />
+        <meta property="og:description" content={t("meta.description")} />
         <meta property="og:url" content="https://esventure.nl/" />
         <meta property="og:type" content="website" />
         <meta property="og:image" content="https://esventure.lovable.app/og-image.jpg" />
@@ -148,7 +144,7 @@ const Index = () => {
             "@type": "ProfessionalService",
             name: "Es Venture",
             url: "https://esventure.nl",
-              description: t("hero.lead"),
+              description: t("meta.description"),
             founder: { "@type": "Person", name: "Esther Woerdman" },
             sameAs: ["https://www.linkedin.com/in/estherwoerdman/"],
             address: { "@type": "PostalAddress", addressCountry: "NL" },
@@ -161,16 +157,16 @@ const Index = () => {
 
         <main>
           <section id="hero" className="relative overflow-hidden bg-primary text-primary-foreground">
-            <div className="container mx-auto px-4 pt-28 pb-16 md:pt-32 md:pb-20">
+            <div className="container mx-auto px-4 pt-28 pb-8 md:pt-24 md:pb-8">
               <div className="grid gap-12 md:grid-cols-[1fr_0.9fr] md:items-end">
-                <div className="relative z-10">
+                <div className="relative z-10 min-w-0">
                   <Reveal>
-                    <Eyebrow className="text-secondary mb-6">{t("hero.eyebrow")}</Eyebrow>
+                    <Eyebrow className="text-secondary mb-4">{t("hero.eyebrow")}</Eyebrow>
                   </Reveal>
                   <Reveal delay={0.05}>
-                    <h1 className="max-w-[11ch] font-display text-5xl font-bold leading-none tracking-normal md:text-7xl lg:text-8xl">
+                    <h1 className="font-display text-3xl font-bold leading-[1.08] tracking-normal min-[375px]:text-4xl md:text-5xl lg:text-6xl">
                       {t("hero.titleStart")}
-                      {t("hero.titleHighlight") ? <span className="text-secondary"> {t("hero.titleHighlight")}</span> : null}
+                      {t("hero.titleHighlight") ? <span className="block whitespace-nowrap text-secondary">{t("hero.titleHighlight")}</span> : null}
                     </h1>
                   </Reveal>
                   <HeroPortrait
@@ -178,22 +174,23 @@ const Index = () => {
                     t={t}
                     className="relative mx-auto mt-8 w-full max-w-[32rem] md:hidden"
                     boxClassName="overflow-hidden rounded-[2rem] bg-secondary ring-1 ring-primary-foreground/25"
-                    imgClassName="aspect-[4/5] w-full object-cover object-top"
+                    imgClassName="aspect-[5/4] w-full object-cover object-[center_25%]"
                     from={{ opacity: 0, y: 24 }}
                   />
                   <Reveal delay={0.1}>
-                    <p className="mt-7 max-w-[42ch] text-lg leading-relaxed text-primary-foreground/85 md:text-xl">
+                    <p className="mt-5 max-w-[39ch] text-lg leading-relaxed text-primary-foreground/85">
                       {t("hero.lead")}
                     </p>
+                    <p className="mt-5 max-w-[44ch] text-sm leading-relaxed text-primary-foreground/85">{t("hero.audience")}</p>
                   </Reveal>
                   <Reveal delay={0.15}>
-                    <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+                    <div className="mt-6 flex flex-col gap-3 sm:flex-row">
                       <Button
                         size="lg"
                         className="rounded-full bg-secondary px-8 py-6 text-base font-semibold text-secondary-foreground hover:bg-secondary/90"
                         onClick={() => {
                           analytics.ctaClick("hero_see_work");
-                          scrollTo("work");
+                          scrollTo("ventures");
                         }}
                       >
                         {t("hero.ctaPrimary")}
@@ -205,9 +202,9 @@ const Index = () => {
                         variant="outline"
                         className="rounded-full border-2 border-primary-foreground/45 bg-transparent px-8 py-6 text-base font-semibold text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground"
                       >
-                        <Link to="/start-a-project" onClick={() => analytics.ctaClick("hero_start_project")}>
+                        <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" onClick={() => analytics.bookCallClick()}>
                           {t("hero.ctaSecondary")}
-                        </Link>
+                        </a>
                       </Button>
                     </div>
                   </Reveal>
@@ -226,51 +223,17 @@ const Index = () => {
           </section>
 
 
-          <section id="work" className="relative overflow-hidden border-t-8 border-secondary bg-plum py-16 text-plum-foreground md:py-28">
-            <div className="container mx-auto px-4">
-              <Reveal>
-                <Eyebrow className="text-coral mb-5">{t("work.eyebrow")}</Eyebrow>
-                <h2 className="max-w-[16ch] font-display text-4xl font-bold leading-tight tracking-normal md:text-6xl">
-                  {t("work.title")}
-                </h2>
-                <p className="mt-5 max-w-[54ch] text-lg leading-relaxed text-plum-foreground/70">{t("work.lead")}</p>
-              </Reveal>
-              <CaseGrid />
-            </div>
-          </section>
-
-          <section id="ventures" className="bg-paper py-20 text-paper-foreground md:py-32">
+          <section id="ventures" className="bg-paper py-12 text-paper-foreground md:py-16">
             <div className="container mx-auto px-4">
               <Reveal>
                 <Eyebrow className="text-primary mb-5">{t("ventures.eyebrow")}</Eyebrow>
-                <h2 className="max-w-[18ch] font-display text-4xl font-bold leading-tight tracking-normal md:text-6xl">
+                <h2 className="max-w-[18ch] font-display text-4xl font-bold leading-tight tracking-normal md:text-5xl">
                   {t("ventures.title")}
                 </h2>
                 <p className="mt-5 max-w-[54ch] text-lg leading-relaxed text-plum/75">{t("ventures.lead")}</p>
               </Reveal>
 
-              <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-                {ventures.map((v, i) => {
-                  const meta = ventureMeta[i];
-                  const Icon = meta.icon;
-                  return (
-                    <Reveal key={v.name} delay={i * 0.06} className="h-full">
-                      <article className={`flex h-full flex-col rounded-[1.75rem] border border-plum/15 border-t-4 bg-paper p-6 md:p-7 ${meta.border}`}>
-                        <span className={`flex h-12 w-12 items-center justify-center rounded-2xl ${meta.iconBg}`}>
-                          <Icon className={`h-6 w-6 ${meta.text}`} aria-hidden="true" />
-                        </span>
-                        <h3 className="mt-6 font-display text-2xl font-bold leading-tight">{v.name}</h3>
-                        <p className="mt-3 font-semibold leading-snug">{v.bold}</p>
-                        <p className="mt-2 flex-1 text-base leading-relaxed text-plum/75">{v.text}</p>
-                        <Link to={`/ventures/${meta.slug}`} className={`mt-6 inline-flex items-center gap-2 font-semibold hover:underline ${meta.text}`}>
-                          {v.link}
-                          <ArrowRight className="h-4 w-4" />
-                        </Link>
-                      </article>
-                    </Reveal>
-                  );
-                })}
-              </div>
+              <VentureGrid />
 
               <Reveal delay={0.08}>
                 <div className="mt-10 flex flex-col items-start gap-4 border-t border-plum/15 pt-8 sm:flex-row sm:items-center sm:justify-between">
@@ -284,7 +247,39 @@ const Index = () => {
             </div>
           </section>
 
-          <section id="studio" className="bg-paper text-paper-foreground py-20 md:py-28">
+          <section id="work" className="relative overflow-hidden border-t-8 border-secondary bg-plum py-12 text-plum-foreground md:py-16">
+            <div className="container mx-auto px-4">
+              <Reveal>
+                <Eyebrow className="text-coral mb-5">{t("work.eyebrow")}</Eyebrow>
+                <h2 className="max-w-[16ch] font-display text-4xl font-bold leading-tight tracking-normal md:text-6xl">
+                  {t("work.title")}
+                </h2>
+                <p className="mt-5 max-w-[54ch] text-lg leading-relaxed text-plum-foreground/70">{t("work.lead")}</p>
+              </Reveal>
+              <CaseGrid />
+            </div>
+          </section>
+
+          <section id="approach" className="bg-secondary py-12 text-secondary-foreground md:py-16">
+            <div className="container mx-auto px-4">
+              <Reveal>
+                <Eyebrow className="mb-4">{t("working.eyebrow")}</Eyebrow>
+                <h2 className="max-w-[22ch] font-display text-4xl font-bold leading-tight md:text-5xl">{t("working.title")}</h2>
+                <p className="mt-5 max-w-[65ch] text-lg leading-relaxed">{t("working.lead")}</p>
+              </Reveal>
+              <div className="mt-10 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
+                {working.map((item, index) => <Reveal key={item.title} delay={index * 0.05}>
+                  <div className="border-t border-secondary-foreground/25 pt-5">
+                    <span className="text-sm font-bold">0{index + 1}</span>
+                    <h3 className="mt-4 font-display text-xl font-bold">{item.title}</h3>
+                    <p className="mt-3 leading-relaxed text-secondary-foreground/80">{item.text}</p>
+                  </div>
+                </Reveal>)}
+              </div>
+            </div>
+          </section>
+
+          <section id="studio" className="bg-paper text-paper-foreground py-12 md:py-16">
             <div className="container mx-auto px-4">
               <div className="grid max-w-6xl gap-12 md:grid-cols-12 md:gap-16">
                 <div className="self-start md:sticky md:top-24 md:col-span-5">
@@ -311,23 +306,12 @@ const Index = () => {
                       {studioTitleRest ? <span className="text-primary"> {studioTitleRest}</span> : null}
                     </h2>
                     <div className="mt-8 max-w-[64ch] space-y-6 text-base leading-relaxed md:text-lg">
-                      {studioParagraphs.map((p, i) =>
-                        i === 3 ? (
-                          <p key={p} className="rounded-[1rem] bg-secondary/50 p-5 font-medium text-secondary-foreground shadow-sm">
-                            {p}
-                          </p>
-                        ) : (
-                          <p
-                            key={p}
-                            className="cursor-default border-l-2 border-transparent pl-0 text-plum/80 opacity-85 transition-all duration-300 hover:border-primary hover:pl-4 hover:text-plum hover:opacity-100"
-                          >
-                            {p}
-                          </p>
-                        )
-                      )}
+                      {studioParagraphs.map((paragraph) => (
+                        <p key={paragraph} className="text-plum/80">{paragraph}</p>
+                      ))}
                     </div>
                     <Button asChild className="mt-8 rounded-full bg-primary text-primary-foreground shadow-lg shadow-primary/20 transition-transform duration-300 hover:-translate-y-0.5 hover:bg-primary/90">
-                      <Link to="/start-a-project">{t("studio.link")}</Link>
+                      <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">{t("studio.link")}</a>
                     </Button>
                   </div>
                 </Reveal>
@@ -335,7 +319,7 @@ const Index = () => {
             </div>
           </section>
 
-          <section id="trust" className="bg-paper text-paper-foreground py-16 md:py-24">
+          <section id="trust" className="bg-paper text-paper-foreground py-12 md:py-16">
             <div className="container mx-auto px-4">
               <Reveal>
                 <Eyebrow className="text-plum/55 text-center">{t("trust.eyebrow")}</Eyebrow>
@@ -364,6 +348,21 @@ const Index = () => {
                   {t("trust.copy")}
                 </p>
               </Reveal>
+            </div>
+          </section>
+
+          <section id="faq" className="border-t border-border bg-background py-12 text-foreground md:py-16">
+            <div className="container mx-auto grid gap-8 px-4 md:grid-cols-[0.8fr_1.2fr] md:gap-16">
+              <div><Eyebrow className="mb-4 text-primary">{t("faq.eyebrow")}</Eyebrow><h2 className="font-display text-4xl font-bold leading-tight md:text-5xl">{t("faq.title")}</h2></div>
+              <Accordion type="single" collapsible>
+                {questions.map((item, index) => <AccordionItem key={item.question} value={`faq-${index}`}>
+                  <AccordionTrigger className="gap-4 py-5 text-left text-lg font-semibold">{item.question}</AccordionTrigger>
+                  <AccordionContent className="text-base leading-relaxed text-muted-foreground">
+                    <p>{item.answer}</p>
+                    {item.to && <Button asChild variant="link" className="mt-3 h-auto p-0 text-foreground"><Link to={item.to}>{item.link}<ArrowUpRight /></Link></Button>}
+                  </AccordionContent>
+                </AccordionItem>)}
+              </Accordion>
             </div>
           </section>
 
@@ -407,18 +406,18 @@ const Index = () => {
                 <Reveal delay={0.12}>
                   <div className="mt-9 flex flex-col gap-3 sm:flex-row">
                     <Button asChild size="lg" className="rounded-full bg-secondary px-8 py-6 text-base font-semibold text-secondary-foreground hover:bg-secondary/90">
-                      <Link to="/start-a-project" onClick={() => analytics.ctaClick("final_start_project")}>
+                      <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" onClick={() => analytics.bookCallClick()}>
                         {t("finalCta.primary")}
                         <ArrowRight className="ml-2 h-5 w-5" />
-                      </Link>
+                      </a>
                     </Button>
                     <Button
                       size="lg"
                       variant="outline"
-                      onClick={openBooking}
+                      asChild
                       className="rounded-full border-2 border-primary-foreground/45 bg-transparent px-8 py-6 text-base font-semibold text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground"
                     >
-                      {t("finalCta.secondary")}
+                      <Link to="/start-a-project">{t("finalCta.secondary")}</Link>
                     </Button>
                   </div>
                 </Reveal>

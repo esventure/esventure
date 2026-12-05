@@ -1,14 +1,16 @@
 {
   "meta": {
-    "title": "Es Venture: digitale studio voor ondernemers"
+    "title": "Es Venture: digitale studio voor ondernemers",
+    "description": "Je digitale aanspreekpunt voor merk, website, app en AI. Ik denk mee en regel het, van eerste idee tot livegang. Voor kleine ondernemers en MKB."
   },
   "nav": {
     "work": "Werk",
     "services": "Services",
     "studio": "Studio",
-    "startProject": "Start een project",
+    "startProject": "Kennismaken",
     "tagline": "Digitale studio voor ondernemers",
-    "ventures": "Ventures"
+    "ventures": "Ventures",
+    "approach": "Werkwijze"
   },
   "language": {
     "switchTo": "Wissel taal",
@@ -16,13 +18,14 @@
     "nl": "NL"
   },
   "hero": {
-    "eyebrow": "Digitale studio voor ondernemers",
-    "titleStart": "Jij bent de ster van de show.",
-    "titleHighlight": "",
-    "lead": "Es Venture is je digitale aanspreekpunt. Een logo, een website, een app of AI die echt iets voor je doet. Ik denk mee, ik bouw het en ik regel de rest. Voor een eerlijke prijs, want goed digitaal werk is niet alleen voor de grote jongens.",
-    "ctaPrimary": "Mijn werk",
-    "ctaSecondary": "Start een project",
-    "portraitAlt": "Ik, oprichter van Es Venture"
+    "eyebrow": "Es Venture · Digitale studio voor ondernemers",
+    "titleStart": "Je digitale",
+    "titleHighlight": "aanspreekpunt.",
+    "lead": "Een merk dat bij je past. Een website die voor je werkt. Of een app of AI die werk uit handen neemt. Ik denk met je mee en regel het, van eerste idee tot livegang.",
+    "ctaPrimary": "Ontdek de Ventures",
+    "ctaSecondary": "Plan een kennismaking",
+    "portraitAlt": "Ik, oprichter van Es Venture",
+    "audience": "Voor kleine ondernemers en MKB. Zonder eigen IT- of marketingafdeling, mét plannen."
   },
   "whenToCallMe": {
     "title": "Wanneer mij te bellen",
@@ -188,7 +191,7 @@
     "ctaCall": "Boek een gesprek"
   },
   "footer": {
-    "tagline": "Creatieve digitale studio voor ondernemers. Merken, websites en prototypes, rechtstreeks samen met jou gemaakt.",
+    "tagline": "Je digitale aanspreekpunt. Voor je merk, website, app en AI. Ook na de livegang.",
     "getInTouch": "Contact",
     "more": "Meer",
     "linkedin": "LinkedIn - Esther Woerdman",
@@ -236,8 +239,8 @@
   },
   "work": {
     "eyebrow": "GESELECTEERD WERK",
-    "title": "Verschillende cases.",
-    "lead": "Ik dompel mij het liefst helemaal onder in de casus, zodat ik jouw idee goed kan visualiseren. ",
+    "title": "Niet alleen een goed verhaal.",
+    "lead": "Dit is wat ik maak. Voor bedrijven met een eigen gezicht, en ideeën die je eerst wilt proberen.",
     "cue": "Bekijk het project",
     "archiveTitle": "Meer dingen duidelijk, praktisch en echt gemaakt",
     "clientLabel": "Klant",
@@ -351,20 +354,17 @@
     ]
   },
   "studio": {
-    "eyebrow": "DE STUDIO",
-    "title": "Klein. Maar serieus over het werk.",
+    "eyebrow": "AANGENAAM, ESTHER",
+    "title": "Korte lijnen. Groot betrokken.",
     "paragraphs": [
-      "Hoi! Ik ben Esther. Ik heb jaren binnen bedrijven gewerkt aan digitale projecten. Boekingssystemen, platformen, migraties. Mijn werk was zorgen dat het ding ook echt af kwam, met alle partijen die daarbij horen. Dat doe ik nog steeds als Digital Delivery Manager.",
-      "Wat me daar opviel: hoe langer een project duurde, hoe verder het af kwam te staan van waar het over ging. Maanden aan documenten, en pas op het laatst iets om naar te kijken. Terwijl ik het liefst juist dát doe. Iets wat in iemands hoofd zit op een scherm zetten, zodat je er samen wat van kunt vinden.",
-      "Daarvoor is Es Venture er. Hier werk ik klein en snel, met ondernemers die zelf het gezicht van hun bedrijf zijn. Geen stuurgroep, geen maandenlange trajecten. Je zit met de persoon die het ook maakt.",
-      "Hoe dat gaat: we beginnen met een gesprek waarin ik waarschijnlijk te veel vraag. Hoe praten je klanten over je, waar ben je stiekem trots op, welke concurrentensite irriteert je en waarom precies. Daar komt bijna altijd het idee uit waar de rest op gaat leunen.",
-      "Daarna zie je snel iets. Een ontwerp, of een prototype waar je echt op kunt klikken. Vaak vind je er dan nog niks van, en dat is prima. Zo komen we erachter wat het wél moet worden. Vervolgens kan ik uren op één detail blijven zitten. Een knop die net niet goed voelt, een kleur die ergens naast zit. Dat is het leukste deel.",
-      "Mijn beste ideeën krijg ik trouwens zelden achter mijn bureau. Meestal tijdens het hardlopen langs het Westerpark.",
-      "Heeft een project een fotograaf, developer of tekstschrijver nodig, dan haal ik iemand erbij die ik al jaren ken. Jij houdt één aanspreekpunt."
+      "Ik ben Esther. Jarenlang zorgde ik binnen bedrijven dat digitale projecten ook echt af kwamen. Van boekingssystemen tot platformen. Ik weet wat er bij komt kijken, én wat je kunt overslaan.",
+      "Met Es Venture maak ik die ervaring toegankelijk voor kleine ondernemers en MKB. Je hoeft geen eigen digitaal team te hebben om goed digitaal werk te laten maken.",
+      "Je werkt rechtstreeks met mij. Heeft je project een fotograaf, developer of tekstschrijver nodig? Dan haal ik die erbij. Jij houdt één aanspreekpunt, ook als er achter de schermen meer mensen meedoen.",
+      "En als alles live staat, verdwijn ik niet. Ik blijf je sparringpartner voor wat er daarna komt. Mijn beste ideeën krijg ik trouwens meestal tijdens het hardlopen langs het Westerpark."
     ],
-    "link": "Vertel me wat je wil",
+    "link": "Laten we kennismaken",
     "portraitAlt": "Ik aan het werk",
-    "tag": "Solo fixer"
+    "tag": "Je digitale aanspreekpunt"
   },
   "start": {
     "eyebrow": "ZO BEGIN IK",
@@ -392,10 +392,10 @@
     "copy": "Van startende ondernemers tot grote organisaties."
   },
   "finalCta": {
-    "title": "Klaar voor een Es Venture?",
-    "copy": "Vertel me wat je wil maken. Ik zeg je wat de helderste route is.",
-    "primary": "Start een project",
-    "secondary": "Boek een gesprek van 20 minuten"
+    "title": "Wat mag ik van je bord nemen?",
+    "copy": "Je hoeft nog geen plan te hebben. Vertel waar je tegenaan loopt of wat je wilt maken. Ik denk met je mee en zeg eerlijk wat een goede eerste stap is.",
+    "primary": "Plan een gratis kennismaking",
+    "secondary": "Vertel me je idee"
   },
   "startPage": {
     "eyebrow": "START EEN PROJECT",
@@ -624,36 +624,89 @@
   },
   "ventures": {
     "eyebrow": "Ventures",
-    "title": "Vier manieren om je bedrijf een zet te geven",
-    "lead": "Een merk, een website, een app of AI. Jij kiest wat nu nodig is. Ik zorg dat het er komt.",
-    "unsure": "Geen idee waar je moet beginnen? Prima.",
+    "title": "Vier manieren om je bedrijf verder te brengen",
+    "lead": "Een merk, een website, een app of AI. Je kiest wat je nu nodig hebt. Ik regel de rest.",
+    "unsure": "Weet je niet waar je moet beginnen?",
     "cta": "Plan een gratis kennismaking",
     "comingSoon": "Hier wordt nog aan gebouwd. Kom snel terug.",
     "back": "Terug naar Ventures",
     "items": [
       {
         "name": "Brand Venture",
-        "bold": "Een logo en huisstijl die echt van jou zijn.",
-        "text": "Kleuren, letters en toon samen in één brandbook. Zo zie je overal hetzelfde bedrijf.",
+        "bold": "Een merk dat klopt. Overal.",
+        "text": "Logo, kleuren, typografie en je eigen toon. Samen in een online brandbook.",
         "link": "Bekijk Brand Venture"
       },
       {
         "name": "Web Venture",
-        "bold": "Een website die laat zien wat je doet.",
-        "text": "Ontwerp, bouw en goed gevonden worden. In Google en in AI-zoekmachines.",
+        "bold": "Een website die voor je werkt.",
+        "text": "Ontwerp, bouw en vindbaarheid in Google en AI-zoekmachines. Ook als je site al bestaat.",
         "link": "Bekijk Web Venture"
       },
       {
         "name": "App Venture",
-        "bold": "Een app of tool op maat.",
-        "text": "Voor alles wat nu nog in Excel en losse mailtjes rondzwerft.",
+        "bold": "Je eigen app of tool.",
+        "text": "Een klantportaal, boekingssysteem of interne tool. Gebouwd voor hoe jij werkt.",
         "link": "Bekijk App Venture"
       },
       {
         "name": "AI Venture",
-        "bold": "AI die écht meewerkt in je bedrijf.",
-        "text": "Agents en automatiseringen die passen bij hoe jij al werkt.",
+        "bold": "Minder handwerk. Meer tijd.",
+        "text": "Agents en automatiseringen die passen in je bedrijf. Geen hype, wel iets dat werkt.",
         "link": "Bekijk AI Venture"
+      }
+    ],
+    "metaTitle": "Ventures: merk, website, app en AI | Es Venture",
+    "overview": "Alle Ventures"
+  },
+  "working": {
+    "eyebrow": "ZO WERK IK",
+    "title": "Geen groot traject. Wel goed geregeld.",
+    "lead": "Goed digitaal werk is niet alleen voor bedrijven met grote budgetten. Ik zoek de route die bij jouw bedrijf past. Soms bouw ik iets nieuws. Soms is verbeteren wat er al staat precies genoeg.",
+    "items": [
+      {
+        "title": "Eerlijk advies",
+        "text": "Ik zeg het ook als je iets niet nodig hebt. Liever een goede keuze dan een grotere klus."
+      },
+      {
+        "title": "Klein beginnen",
+        "text": "Eerst een gesprek. Dan pakken we aan wat het meeste oplevert. Je ziet snel iets waar je op kunt reageren."
+      },
+      {
+        "title": "Eén aanspreekpunt",
+        "text": "Ik houd de draad vast en haal er een specialist bij als dat nodig is. Jij hoeft geen team te managen."
+      },
+      {
+        "title": "Ook na livegang",
+        "text": "Je bedrijf blijft veranderen. Ik blijf beschikbaar om mee te denken, bij te sturen en verder te bouwen."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "GOED OM TE WETEN",
+    "title": "Misschien vraag je je af…",
+    "items": [
+      {
+        "question": "Moet ik al precies weten wat ik nodig heb?",
+        "answer": "Nee. Een idee of iets waar je tegenaan loopt is genoeg. In een gratis kennismaking bekijken we wat er speelt en waar je het beste begint."
+      },
+      {
+        "question": "Kun je ook verbeteren wat ik al heb?",
+        "answer": "Zeker. Een nieuw logo, een nieuwe site of een nieuwe tool is niet altijd nodig. Ik kijk eerst wat er al staat en wat je daarmee kunt doen."
+      },
+      {
+        "question": "Hoe weet ik wat het gaat kosten?",
+        "answer": "Ik spreek de prijs vooraf met je af, op basis van wat je nodig hebt. Verandert er iets aan het werk? Dan bespreken we dat voordat ik verder ga. Je kunt op Start een project ook eerst een plan met een prijsindicatie aanvragen."
+      },
+      {
+        "question": "Ben je er ook als alles live staat?",
+        "answer": "Ja. Ik blijf je digitale aanspreekpunt. Onderhoud, aanpassingen of een volgende stap spreken we samen af."
+      },
+      {
+        "question": "Kun je mijn bestaande website beoordelen?",
+        "answer": "Ja. Ik geef je een eerlijke review met concrete verbeterpunten. Vaste prijs: €195, exclusief btw. Je hoeft niet meteen een nieuwe website te laten maken.",
+        "link": "Naar Web Venture",
+        "to": "/ventures/web"
       }
     ]
   }

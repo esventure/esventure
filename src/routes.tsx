@@ -7,6 +7,7 @@ import StyleGuide from "./pages/StyleGuide";
 import StartProject from "./pages/StartProject";
 import CasePage from "./pages/CasePage";
 import VenturePage from "./pages/VenturePage";
+import VenturesOverview from "./pages/VenturesOverview";
 
 export const routes: RouteRecord[] = [
   {
@@ -18,6 +19,7 @@ export const routes: RouteRecord[] = [
       { path: "work/dennis-gerrits", element: <CasePage slug="dennis-gerrits" />, entry: "src/pages/CasePage.tsx" },
       { path: "work/studio-ingrid-de-reuver", element: <CasePage slug="studio-ingrid-de-reuver" />, entry: "src/pages/CasePage.tsx" },
       { path: "work/hap", element: <CasePage slug="hap" />, entry: "src/pages/CasePage.tsx" },
+      { path: "ventures", element: <VenturesOverview />, entry: "src/pages/VenturesOverview.tsx" },
       { path: "ventures/brand", element: <VenturePage slug="brand" />, entry: "src/pages/VenturePage.tsx" },
       { path: "ventures/web", element: <VenturePage slug="web" />, entry: "src/pages/VenturePage.tsx" },
       { path: "ventures/app", element: <VenturePage slug="app" />, entry: "src/pages/VenturePage.tsx" },

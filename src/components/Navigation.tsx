@@ -83,7 +83,9 @@ const trackedSections: Array<{ id: string; zone: NavZone }> = [
   { id: "hero", zone: "hero" },
   { id: "work", zone: "ink" },
   { id: "ventures", zone: "paper" },
+  { id: "approach", zone: "yellow" },
   { id: "studio", zone: "paper" },
+  { id: "faq", zone: "paper" },
   { id: "trust", zone: "paper" },
   { id: "final-cta", zone: "purple" },
   { id: "footer", zone: "ink" },
@@ -143,8 +145,9 @@ const Navigation = () => {
   };
 
   const navLinks = [
-    { label: t("nav.work"), id: "work" },
     { label: t("nav.ventures"), id: "ventures" },
+    { label: t("nav.work"), id: "work" },
+    { label: t("nav.approach"), id: "approach" },
     { label: t("nav.studio"), id: "studio" },
   ];
   const ventureItems = (t("ventures.items", { returnObjects: true }) as Array<{ name: string }>).map((v, i) => ({
@@ -169,33 +172,35 @@ const Navigation = () => {
             className="hover:opacity-80 transition-opacity"
             aria-label="Es Venture home"
           >
-            <span className="flex items-center gap-3">
+            <span className="flex flex-col items-start gap-1">
               <img
                 src={logoEV}
                 alt="Es Venture"
-                className={cn("h-11 transition-all", current.logoInvert && "brightness-0 invert")}
+                className={cn("h-8 transition-all", current.logoInvert && "brightness-0 invert")}
               />
-              <span className={cn("hidden max-w-[10rem] text-xs font-medium leading-tight lg:block", current.text)}>
+              <span className={cn("max-w-[15rem] text-[10px] font-medium leading-tight sm:text-xs", current.text)}>
                 {t("nav.tagline")}
               </span>
             </span>
           </Link>
 
           {/* Desktop */}
-          <div className="hidden md:flex items-center gap-7">
+          <div className="hidden md:flex items-center gap-4 lg:gap-6">
             {navLinks.map((link) =>
               link.id === "ventures" ? (
                 <div key={link.id} className="group relative">
-                  <button
+                  <Button
+                    variant="ghost"
                     onClick={() => goToSection(link.id)}
-                    className={cn("inline-flex items-center gap-1 text-[15px] font-medium transition-colors", current.text, current.textHover)}
+                    className={cn("h-auto gap-1 bg-transparent p-0 text-[15px] font-medium hover:bg-transparent hover:text-current", current.text, current.textHover)}
                     aria-haspopup="true"
                   >
                     {link.label}
                     <ChevronDown className="h-4 w-4 transition-transform group-hover:rotate-180" />
-                  </button>
+                  </Button>
                   <div className="invisible absolute left-1/2 top-full z-50 -translate-x-1/2 pt-3 opacity-0 transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
                     <div className="min-w-[13rem] rounded-2xl border border-plum/10 bg-paper p-2 text-paper-foreground shadow-lg">
+                      <Link to="/ventures" className="block rounded-xl px-4 py-2.5 text-[15px] font-semibold hover:bg-muted">{t("ventures.overview")}</Link>
                       {ventureItems.map((v) => (
                         <Link key={v.to} to={v.to} className="block rounded-xl px-4 py-2.5 text-[15px] font-medium hover:bg-muted hover:text-primary">
                           {v.name}
@@ -205,20 +210,21 @@ const Navigation = () => {
                   </div>
                 </div>
               ) : (
-                <button
+                <Button
+                  variant="ghost"
                   key={link.id}
                   onClick={() => goToSection(link.id)}
-                  className={cn("text-[15px] font-medium transition-colors", current.text, current.textHover)}
+                  className={cn("h-auto bg-transparent p-0 text-[15px] font-medium hover:bg-transparent hover:text-current", current.text, current.textHover)}
                 >
                   {link.label}
-                </button>
+                </Button>
               )
             )}
             <Button
               asChild
               className={cn("rounded-full font-semibold px-5 text-[15px] border transition-colors", current.button)}
             >
-              <Link to="/start-a-project">{t("nav.startProject")}</Link>
+              <a href="https://calendar.app.google/5GxNAzn7W3FJNMrh8" target="_blank" rel="noopener noreferrer">{t("nav.startProject")}</a>
             </Button>
             <LanguageToggle variant={current.langVariant} />
           </div>
@@ -226,14 +232,16 @@ const Navigation = () => {
           {/* Mobile */}
           <div className="md:hidden flex items-center gap-2">
             <LanguageToggle variant={current.langVariant} />
-            <button
+            <Button
+              variant="ghost"
+              size="icon"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               className={cn("p-2 transition-colors", current.text, current.textHover)}
               aria-label="Toggle menu"
               aria-expanded={isMobileMenuOpen}
             >
               {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-            </button>
+            </Button>
           </div>
         </div>
       </div>
@@ -248,18 +256,20 @@ const Navigation = () => {
         <div className="container mx-auto px-4 py-4 space-y-1">
           {navLinks.map((link) => (
             <React.Fragment key={link.id}>
-            <button
+            <Button
+              variant="ghost"
               onClick={() => goToSection(link.id)}
               className={cn(
-                "block w-full text-left py-3 transition-colors font-medium text-lg",
+                "h-auto w-full justify-start bg-transparent py-3 text-left text-lg font-medium hover:bg-transparent hover:text-current",
                 current.text,
                 current.textHover
               )}
             >
               {link.label}
-            </button>
+            </Button>
             {link.id === "ventures" && (
               <div className="mb-2 space-y-1 border-l border-current/20 pl-4">
+                <Link to="/ventures" onClick={() => setIsMobileMenuOpen(false)} className={cn("block py-1.5 font-semibold", current.text)}>{t("ventures.overview")}</Link>
                 {ventureItems.map((v) => (
                   <Link
                     key={v.to}
@@ -279,7 +289,7 @@ const Navigation = () => {
             onClick={() => setIsMobileMenuOpen(false)}
             className={cn("w-full rounded-full font-semibold text-base py-3 border transition-colors", current.button)}
           >
-            <Link to="/start-a-project">{t("nav.startProject")}</Link>
+            <a href="https://calendar.app.google/5GxNAzn7W3FJNMrh8" target="_blank" rel="noopener noreferrer">{t("nav.startProject")}</a>
           </Button>
         </div>
       </div>

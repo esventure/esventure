@@ -40,3 +40,32 @@ test("Venture-pagina's noemen nooit het uurtarief of geschatte uren", () => {
     }
   }
 });
+
+const expectedOffers = {
+  brand: [[1250, true], [2950, true]],
+  web: [[1950, true], [2950, true]],
+  app: [[1500, true], [4500, true]],
+  ai: [[495, false], [2500, true]],
+};
+for (const [slug, expected] of Object.entries(expectedOffers)) {
+  test(`${slug}: de bevestigde prijzen en vanafregels kloppen in NL en EN`, () => {
+    const venture = ventures.find((item) => item.slug === slug);
+    for (const language of ["nl", "en"]) {
+      expect(venture?.[language].offers?.map((offer) => [offer.amount, offer.starting])).toEqual(expected);
+    }
+  });
+}
+test("Websitereview kost vast 195 euro en staat alleen bij Web Venture", () => {
+  for (const venture of ventures) {
+    for (const language of ["nl", "en"]) {
+      expect(venture[language].review?.amount).toBe(venture.slug === "web" ? 195 : undefined);
+    }
+  }
+});
+test("AI gebruikt mogelijke toepassingen, geen onbevestigde klantcases", () => {
+  const ai = ventures.find((venture) => venture.slug === "ai");
+  expect(ai?.nl.cases).toBeUndefined();
+  expect(ai?.en.cases).toBeUndefined();
+  expect(ai?.nl.examples?.length).toBe(3);
+  expect(ai?.en.examples?.length).toBe(3);
+});
