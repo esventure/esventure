@@ -132,6 +132,7 @@ export const ventures: VentureDefinition[] = [
           description: "Een warme en persoonlijke uitstraling voor een fotograaf, met opvallend roze, editorial typografie en haar eigen werk centraal.",
         },
       ],
+      price: "Vanaf €1.250. Samen met Web Venture vanaf €2.950.",
       next: {
         text: "Je merk staat. Tijd voor een website die het laat zien.",
         label: "Naar Web Venture",
@@ -192,6 +193,7 @@ export const ventures: VentureDefinition[] = [
           description: "A warm and personal identity for a photographer, with striking pink, editorial typography and her own work at the centre.",
         },
       ],
+      price: "From €1,250. Together with Web Venture from €2,950.",
       next: {
         text: "Your brand is in place. Time for a website that shows it off.",
         label: "Go to Web Venture",
