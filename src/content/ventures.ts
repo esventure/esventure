@@ -215,7 +215,58 @@ export const ventures: VentureDefinition[] = [
       promise: "Een website die laat zien wat je doet.",
       subtext: "Ontwerp, bouw en goed gevonden worden. In Google en in AI-zoekmachines.",
       cta: "Plan een kennismaking",
-      comingSoon: "Hier wordt nog aan gebouwd. Kom snel terug.",
+      painPoints: [
+        "Je site zegt niets meer over wie je nu bent.",
+        "Bezoekers lezen één scherm en vertrekken.",
+        "Je bent niet te vinden. Niet in Google, niet in AI-antwoorden.",
+      ],
+      deliverables: [
+        "Een website die klopt met je merk, van eerste scherm tot voetnoot",
+        "Een structuur die in één scherm uitlegt wat je aanbiedt",
+        "Routes naar contact, boeking of bestelling",
+        "Snelle techniek die goed werkt op telefoon en desktop",
+        "Titels, teksten en data die Google en AI-zoekmachines kunnen lezen",
+        "Een live site op je eigen domein, met alle bestanden erbij",
+      ],
+      steps: [
+        {
+          title: "Kennismaking",
+          description: "Wat je doet, wie je klant is en wat de site voor je moet doen.",
+        },
+        {
+          title: "Richting",
+          description: "Ik zet de structuur en de stijl op een rij. Jij kiest wat bij je past.",
+        },
+        {
+          title: "Bouw",
+          description: "Ik ontwerp en bouw de site, van eerste scherm tot contactformulier.",
+        },
+        {
+          title: "Lancering",
+          description: "De site gaat live op je eigen domein, met alles wat erbij hoort.",
+        },
+      ],
+      cases: [
+        {
+          name: "Studio Ingrid de Reuver",
+          slug: "studio-ingrid-de-reuver",
+          description: "Een warme, persoonlijke site voor een fotograaf, met haar eigen werk centraal en een route naar boeken.",
+        },
+        {
+          name: "Dennis Gerrits",
+          slug: "dennis-gerrits",
+          description: "Een site voor een Amsterdamse gids, gebouwd op zijn merk: rustig, persoonlijk en vertrouwd.",
+        },
+      ],
+      next: {
+        text: "Je site staat. Nu iets dat je dagelijkse werk makkelijker maakt.",
+        label: "Naar App Venture",
+        slug: "app",
+      },
+      closing: {
+        question: "Klaar voor een website die klopt?",
+        cta: "Plan een kennismaking",
+      },
     },
     en: {
       metaTitle: "Web Venture: website design and improvement | Es Venture",
@@ -224,7 +275,58 @@ export const ventures: VentureDefinition[] = [
       promise: "A website that shows what you do.",
       subtext: "Design, build and getting found. In Google and in AI search.",
       cta: "Book an intro call",
-      comingSoon: "Still being built. Check back soon.",
+      painPoints: [
+        "Your site no longer says who you are today.",
+        "Visitors read one screen and leave.",
+        "You are nowhere to find. Not in Google, not in AI answers.",
+      ],
+      deliverables: [
+        "A website that matches your brand, from first screen to footer",
+        "A structure that explains what you offer in one screen",
+        "Routes to contact, booking or ordering",
+        "Fast tech that works well on phone and desktop",
+        "Titles, texts and data Google and AI search can read",
+        "A live site on your own domain, with every file included",
+      ],
+      steps: [
+        {
+          title: "Intro call",
+          description: "What you do, who your customer is and what the site should do for you.",
+        },
+        {
+          title: "Direction",
+          description: "I lay out the structure and the style. You choose what feels right.",
+        },
+        {
+          title: "Build",
+          description: "I design and build the site, from first screen to contact form.",
+        },
+        {
+          title: "Launch",
+          description: "The site goes live on your own domain, with everything that comes with it.",
+        },
+      ],
+      cases: [
+        {
+          name: "Studio Ingrid de Reuver",
+          slug: "studio-ingrid-de-reuver",
+          description: "A warm, personal site for a photographer, with her own work at the centre and a clear route to booking.",
+        },
+        {
+          name: "Dennis Gerrits",
+          slug: "dennis-gerrits",
+          description: "A site for an Amsterdam guide, built on his brand: calm, personal and trustworthy.",
+        },
+      ],
+      next: {
+        text: "Your site is up. Now something that makes daily work easier.",
+        label: "Go to App Venture",
+        slug: "app",
+      },
+      closing: {
+        question: "Ready for a website that shows what you do?",
+        cta: "Book an intro call",
+      },
     },
   },
   {
@@ -237,7 +339,52 @@ export const ventures: VentureDefinition[] = [
       promise: "Een app of tool op maat.",
       subtext: "Voor alles wat nu nog in Excel en losse mailtjes rondzwerft.",
       cta: "Plan een kennismaking",
-      comingSoon: "Hier wordt nog aan gebouwd. Kom snel terug.",
+      painPoints: [
+        "Je werk loopt vast op losse sheetjes, mailtjes en geheugen.",
+        "Iedere dag dezelfde handelingen, met de hand gedaan.",
+        "Je hebt een idee voor een app, maar weet niet waar je begint.",
+      ],
+      deliverables: [
+        "Een scherp concept: wat de tool doet en voor wie",
+        "De kernjourney van de gebruiker uitgetekend",
+        "Wireframes en een visuele interfacerichting",
+        "Een klikbaar prototype dat je zelf kunt testen",
+        "Een bouwroute die je kunt voorleggen aan een ontwikkelaar",
+      ],
+      steps: [
+        {
+          title: "Kennismaking",
+          description: "Waar het vastloopt en wat de tool voor je moet doen.",
+        },
+        {
+          title: "Concept",
+          description: "Ik scherp het idee aan: voor wie, welke kern, welke route.",
+        },
+        {
+          title: "Ontwerp",
+          description: "Wireframes en een visuele richting, zodat je ziet hoe het werkt.",
+        },
+        {
+          title: "Prototype",
+          description: "Je krijgt een klikbaar prototype dat je zelf kunt testen.",
+        },
+      ],
+      cases: [
+        {
+          name: "HAP",
+          slug: "hap",
+          description: "Van een los receptidee naar een klikbaar prototype dat je op je telefoon kunt testen.",
+        },
+      ],
+      next: {
+        text: "Een tool die werkt, wordt nog sterker met AI erin.",
+        label: "Naar AI Venture",
+        slug: "ai",
+      },
+      closing: {
+        question: "Klaar om je eigen tool te bouwen?",
+        cta: "Plan een kennismaking",
+      },
     },
     en: {
       metaTitle: "App Venture: custom app and tool development | Es Venture",
@@ -246,7 +393,52 @@ export const ventures: VentureDefinition[] = [
       promise: "An app or tool made to fit.",
       subtext: "For everything still floating around in Excel and loose emails.",
       cta: "Book an intro call",
-      comingSoon: "Still being built. Check back soon.",
+      painPoints: [
+        "Your work runs on loose spreadsheets, emails and memory.",
+        "The same tasks every day, done by hand.",
+        "You have an app idea but no idea where to start.",
+      ],
+      deliverables: [
+        "A sharp concept: what the tool does and for whom",
+        "The core journey drawn out from start to finish",
+        "Wireframes and a visual interface direction",
+        "A clickable prototype you can test yourself",
+        "A build route you can hand to a developer",
+      ],
+      steps: [
+        {
+          title: "Intro call",
+          description: "Where things get stuck and what the tool should do for you.",
+        },
+        {
+          title: "Concept",
+          description: "I sharpen the idea: for whom, what core, which route.",
+        },
+        {
+          title: "Design",
+          description: "Wireframes and a visual direction, so you can see how it works.",
+        },
+        {
+          title: "Prototype",
+          description: "You get a clickable prototype you can test yourself.",
+        },
+      ],
+      cases: [
+        {
+          name: "HAP",
+          slug: "hap",
+          description: "From a loose recipe idea to a clickable prototype you can test on your phone.",
+        },
+      ],
+      next: {
+        text: "A tool that works gets even better with AI inside.",
+        label: "Go to AI Venture",
+        slug: "ai",
+      },
+      closing: {
+        question: "Ready to build your own tool?",
+        cta: "Book an intro call",
+      },
     },
   },
   {
@@ -259,7 +451,45 @@ export const ventures: VentureDefinition[] = [
       promise: "AI die écht meewerkt in je bedrijf.",
       subtext: "Agents en automatiseringen die passen bij hoe jij al werkt.",
       cta: "Plan een kennismaking",
-      comingSoon: "Hier wordt nog aan gebouwd. Kom snel terug.",
+      painPoints: [
+        "Je hoort dat AI alles makkelijker maakt, maar snapt niet waar het bij jou past.",
+        "Je hebt een tool geprobeerd en na twee weken is er niets veranderd.",
+        "De handelingen die je elke dag doet, doen nog steeds jij.",
+      ],
+      deliverables: [
+        "Een nuchtere kijk op waar AI bij jou iets oplevert en waar niet",
+        "Een lijstje met wat je zelf houdt en wat AI overneemt",
+        "Automatiseringen die handwerk uit je dag halen",
+        "Een agent die jouw eigen teksten, data en stijl gebruikt",
+        "Uitleg in gewone taal, zodat je weet wat er draait",
+      ],
+      steps: [
+        {
+          title: "Kennismaking",
+          description: "We lopen je dagelijkse werk langs en zoeken waar het knelt.",
+        },
+        {
+          title: "Kans",
+          description: "Ik wijs uit waar AI je tijd oplevert en waar je het beter niet kunt gebruiken.",
+        },
+        {
+          title: "Bouw",
+          description: "Ik zet de eerste automatisering of agent op, klein en werkend.",
+        },
+        {
+          title: "Overdracht",
+          description: "Je weet hoe je het gebruikt en hoe je het zelf aanpast.",
+        },
+      ],
+      next: {
+        text: "AI klinkt pas overtuigend met een merk dat klopt.",
+        label: "Naar Brand Venture",
+        slug: "brand",
+      },
+      closing: {
+        question: "Klaar om AI aan het werk te zetten?",
+        cta: "Plan een kennismaking",
+      },
     },
     en: {
       metaTitle: "AI Venture: AI for your business | Es Venture",
@@ -268,7 +498,45 @@ export const ventures: VentureDefinition[] = [
       promise: "AI that actually pitches in.",
       subtext: "Agents and automations that fit the way you already work.",
       cta: "Book an intro call",
-      comingSoon: "Still being built. Check back soon.",
+      painPoints: [
+        "You keep hearing AI makes everything easier, but not where it fits you.",
+        "You tried a tool and two weeks later nothing had changed.",
+        "The tasks you do every day are still done by you.",
+      ],
+      deliverables: [
+        "A level-headed look at where AI saves you time and where it does not",
+        "A short list of what you keep and what AI takes over",
+        "Automations that remove handwork from your day",
+        "An agent that uses your own texts, data and style",
+        "An explanation in plain language, so you know what runs",
+      ],
+      steps: [
+        {
+          title: "Intro call",
+          description: "We walk through your daily work and look for what slows you down.",
+        },
+        {
+          title: "Opportunity",
+          description: "I show where AI saves you time and where you are better off without it.",
+        },
+        {
+          title: "Build",
+          description: "I set up the first automation or agent, small and working.",
+        },
+        {
+          title: "Handover",
+          description: "You know how to use it and how to adjust it yourself.",
+        },
+      ],
+      next: {
+        text: "AI sounds convincing only with a brand that feels right.",
+        label: "Go to Brand Venture",
+        slug: "brand",
+      },
+      closing: {
+        question: "Ready to put AI to work?",
+        cta: "Book an intro call",
+      },
     },
   },
 ];

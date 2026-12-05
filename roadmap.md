@@ -7,3 +7,5 @@
 - [x] Voeg de vanafprijs van Brand Venture en de combinatieprijs met Web Venture toe.
 - [x] Werk metadata, Service JSON-LD, sitemap en prerendering voor vier Venture-routes bij.
 - [x] Controleer de vier pagina's op desktop en mobiel.
+- [x] Vul de Web-, App- en AI Venture-pagina's met echte content in NL en EN.
+- [ ] Zet vanafprijzen op Web, App en AI Venture (wacht op Esther).

@@ -68,7 +68,7 @@ const VenturePage = ({ slug }: { slug: VentureSlug }) => {
   const accent = accentStyles[definition.accent];
   const Icon = ventureIcons[definition.slug];
   const canonical = `https://esventure.nl/ventures/${definition.slug}`;
-  const isComplete = Boolean(content.painPoints && content.deliverables && content.steps && content.cases && content.next && content.closing);
+  const isComplete = Boolean(content.painPoints && content.deliverables && content.steps && content.next && content.closing);
 
   const serviceSchema = {
     "@context": "https://schema.org",
@@ -198,31 +198,33 @@ const VenturePage = ({ slug }: { slug: VentureSlug }) => {
                 </div>
               </section>
 
-              <section className="py-16 md:py-24">
-                <div className="container mx-auto px-4">
-                  <h2 className="font-display text-4xl font-bold tracking-normal md:text-5xl">{labels.casesTitle}</h2>
-                  <div className="mt-10 grid gap-7 md:grid-cols-2">
-                    {content.cases!.map((caseItem) => {
-                      const image = caseMedia[caseItem.slug]?.screens[0]?.src;
-                      return (
-                        <Link key={caseItem.slug} to={`/work/${caseItem.slug}`} className="group overflow-hidden rounded-[1.75rem] border border-plum/15 bg-paper transition-transform duration-300 hover:-translate-y-1">
-                          <div className="aspect-[16/9] overflow-hidden bg-muted">
-                            {image && <img src={image} alt={caseItem.name} loading="lazy" className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.025]" />}
-                          </div>
-                          <div className="p-6 md:p-8">
-                            <h3 className="font-display text-3xl font-bold">{caseItem.name}</h3>
-                            <p className="mt-3 leading-relaxed text-plum/75">{caseItem.description}</p>
-                            <span className={`mt-6 inline-flex items-center gap-2 font-semibold ${accent.text}`}>
-                              {labels.caseLink}
-                              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                            </span>
-                          </div>
-                        </Link>
-                      );
-                    })}
+              {content.cases && (
+                <section className="py-16 md:py-24">
+                  <div className="container mx-auto px-4">
+                    <h2 className="font-display text-4xl font-bold tracking-normal md:text-5xl">{labels.casesTitle}</h2>
+                    <div className="mt-10 grid gap-7 md:grid-cols-2">
+                      {content.cases.map((caseItem) => {
+                        const image = caseMedia[caseItem.slug]?.screens[0]?.src;
+                        return (
+                          <Link key={caseItem.slug} to={`/work/${caseItem.slug}`} className="group overflow-hidden rounded-[1.75rem] border border-plum/15 bg-paper transition-transform duration-300 hover:-translate-y-1">
+                            <div className="aspect-[16/9] overflow-hidden bg-muted">
+                              {image && <img src={image} alt={caseItem.name} loading="lazy" className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.025]" />}
+                            </div>
+                            <div className="p-6 md:p-8">
+                              <h3 className="font-display text-3xl font-bold">{caseItem.name}</h3>
+                              <p className="mt-3 leading-relaxed text-plum/75">{caseItem.description}</p>
+                              <span className={`mt-6 inline-flex items-center gap-2 font-semibold ${accent.text}`}>
+                                {labels.caseLink}
+                                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                              </span>
+                            </div>
+                          </Link>
+                        );
+                      })}
+                    </div>
                   </div>
-                </div>
-              </section>
+                </section>
+              )}
 
               {content.price && (
                 <section className={`border-y border-plum/10 py-10 ${accent.softBg}`}>
