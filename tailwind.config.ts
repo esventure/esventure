@@ -43,6 +43,15 @@ export default {
           DEFAULT: "hsl(var(--section-yellow))",
           foreground: "hsl(var(--section-yellow-foreground))",
         },
+        ev: {
+          purple: "hsl(var(--primary))",
+          yellow: "hsl(var(--secondary))",
+          lilac: "hsl(var(--ev-lilac))",
+          paper: "hsl(var(--ev-paper))",
+          ink: "hsl(var(--ev-ink))",
+          grape: "hsl(var(--ev-grape))",
+          white: "hsl(var(--background))",
+        },
         venture: {
           brand: "hsl(var(--venture-brand))",
           web: "hsl(var(--venture-web))",

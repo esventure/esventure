@@ -38,6 +38,12 @@ All colors MUST be HSL.
 
     --radius: 1rem;
 
+    /* Es Venture studio palette */
+    --ev-lilac: 283 100% 93%;
+    --ev-paper: 48 22% 95%;
+    --ev-ink: 0 0% 7%;
+    --ev-grape: 279 62% 46%;
+
     /* Colour rhythm zones */
     --plum: 0 0% 7%;
     --plum-foreground: 0 0% 100%;
@@ -218,3 +224,17 @@ All colors MUST be HSL.
   }
 }
 
+
+@layer utilities {
+  .ev-border { border: 3px solid hsl(var(--ev-ink)); }
+  .ev-shadow { box-shadow: 8px 8px 0 hsl(var(--ev-ink)); }
+  .ev-shadow-sm { box-shadow: 4px 4px 0 hsl(var(--ev-ink)); }
+  .ev-tight { letter-spacing: -0.035em; }
+  @keyframes ev-spin { to { transform: rotate(360deg); } }
+  .ev-spin { animation: ev-spin 18s linear infinite; }
+  @keyframes ev-marquee { to { transform: translateX(-50%); } }
+  .ev-marquee { animation: ev-marquee 28s linear infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    .ev-spin, .ev-marquee { animation: none; }
+  }
+}
