@@ -4,14 +4,12 @@ import { cn } from "@/lib/utils";
 import { PageShell, Btn, H2, Eyebrow, Section, Star, useLang, offerLine, toneBg } from "@/components/site/Site";
 import { ClientRow } from "@/components/site/ClientRow";
 import { ventureSummaries, getOffer, formatOffer } from "@/content/ventures";
-import { getCase } from "@/content/cases";
 import estherPhoto from "@/assets/esther-yellow.jpg";
 import estherStudio from "@/assets/esther-studio.jpg";
 
 const Index = () => {
   const { t, lang } = useLang();
   const review = getOffer("web-review");
-  const selectedWork = ["dennis-gerrits", "aniq-design", "school-of-dutch-language", "hap"].map(getCase);
   const steps = [
     [t("Kennismaken", "Intro"), t("Vertel waar je tegenaan loopt en wat je wilt bereiken. Ik denk mee over de volgende stap.", "Tell me what's getting in your way and what you want to achieve. I'll help you find the next step.")],
     [t("Vaste prijs", "Fixed price"), t("Je weet vooraf wat ik ga maken, wat het kost en wanneer het er staat.", "You know what I'll make, what it costs and when it will be ready.")],
@@ -36,7 +34,7 @@ const Index = () => {
             <p className="mt-3 max-w-xl text-lg">{t("Ik ben Esther. Vertel wat je nodig hebt, dan zoeken we samen de beste route.", "I'm Esther. Tell me what you need and we'll find the best way forward together.")}</p>
             <div className="mt-8 flex flex-wrap items-center gap-5">
               <Btn to="/kennismaken" variant="purple">{t("Plan een gratis kennismaking", "Book a free intro")}</Btn>
-              <a href="#werk" className="inline-flex min-h-[48px] items-center gap-2 font-display font-semibold underline underline-offset-4">{t("Bekijk mijn werk", "See my work")} <ArrowRight className="h-4 w-4" aria-hidden="true" /></a>
+              <Link to="/werk" className="inline-flex min-h-[48px] items-center gap-2 font-display font-semibold underline underline-offset-4">{t("Bekijk mijn werk", "See my work")} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
             </div>
           </div>
           <div className="relative mx-auto w-full max-w-sm">
@@ -49,32 +47,6 @@ const Index = () => {
       </section>
 
       <ClientRow />
-
-      <Section tone="paper" id="werk">
-        <div className="flex flex-wrap items-end justify-between gap-6">
-          <div>
-            <Eyebrow className="text-ev-grape">{t("Geselecteerd werk", "Selected work")}</Eyebrow>
-            <H2 className="mt-3 max-w-3xl">{t("Ander bedrijf. Eigen verhaal.", "Different business. Its own story.")}</H2>
-          </div>
-          <Link to="/werk" className="inline-flex min-h-[44px] items-center gap-2 font-display font-semibold underline underline-offset-4">{t("Bekijk al het werk", "See all work")} <ArrowRight className="h-5 w-5" aria-hidden="true" /></Link>
-        </div>
-        <div className="mt-10 grid gap-x-8 gap-y-12 md:grid-cols-2">
-          {selectedWork.map((item) => (
-            <article key={item.slug}>
-              <div className={cn("overflow-hidden rounded-[1rem] border border-ev-ink/10", item.slug === "hap" ? "bg-ev-lilac" : "bg-ev-white")}>
-                <img src={item.image} alt={item.imageAlt?.[lang] ?? item.name} loading="lazy" className={cn("aspect-[4/3] w-full", item.slug === "hap" ? "object-contain p-5 md:p-6" : "object-cover object-top")} />
-              </div>
-              <div className="mt-5 flex flex-wrap items-center justify-between gap-2">
-                <h3 className="font-display text-xl font-semibold md:text-2xl">{item.name}</h3>
-                <span className="text-sm font-semibold text-ev-grape">{item.tags.join(" + ")}</span>
-              </div>
-              <p className="mt-2 max-w-xl text-lg">{item.wanted[lang]}</p>
-              {item.status && <p className="mt-2 text-sm font-semibold text-ev-grape">{item.status[lang]}</p>}
-              <Link to={`/werk?filter=${item.tags[0]}`} aria-label={t(`Meer over ${item.name}`, `More about ${item.name}`)} className="mt-3 inline-flex min-h-[44px] items-center gap-2 font-display font-semibold underline underline-offset-4">{t("Meer over dit project", "More about this project")} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
-            </article>
-          ))}
-        </div>
-      </Section>
 
       <Section tone="white" id="ventures">
         <H2>{t("Waar kan ik je mee helpen?", "What can I help you with?")}</H2>
