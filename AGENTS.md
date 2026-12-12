@@ -1,7 +1,8 @@
 # Project architecture
 
-- Venture pages share `src/pages/VenturePage.tsx` and read bilingual content from `src/content/ventures.ts`, so layout changes stay consistent and content edits have one home.
+- Each Venture has its own page under `src/pages/ventures/` with its own layout and interactive centrepiece, to show range; shared chrome (header, Bekijk ook, CTA, footer, PageShell SEO) lives in `src/components/site/Site.tsx`.
 
-- Homepage and Ventures overview share `VentureGrid`, keeping all four entry points equal and navigation consistent.
+- All prices, lead times and the AI hours formula live in `src/content/ventures.ts` and are covered by `ventures.test.js`; cases live in `src/content/cases.ts`.
+- Old URLs (/ventures/*, /work/*, /start-a-project) redirect to the new Dutch paths so shared links keep working.
 - Public Venture offers store numeric amounts and starting-price flags in the bilingual content source; visible prices and structured data derive from those values to prevent mismatches.
 - Unconfirmed case studies and demos are excluded; AI examples are hypothetical applications, not claimed client outcomes.

@@ -27,8 +27,8 @@ const Index = () => {
         <div className="container mx-auto grid items-center gap-10 px-4 md:grid-cols-[1.25fr_0.75fr] md:px-8">
           <div>
             <Eyebrow>{t("Digitale studio voor ondernemers", "Digital studio for entrepreneurs")}</Eyebrow>
-            <h1 className="mt-4 font-display text-[3.2rem] font-semibold leading-[0.95] ev-tight sm:text-7xl lg:text-[6.5rem]">
-              {t("Je digitale", "Your digital")}<br /><span className="text-ev-grape">{t("aanspreekpunt.", "go-to.")}</span>
+            <h1 className="mt-4 font-display text-[2.75rem] font-semibold leading-[0.95] ev-tight sm:text-7xl lg:text-[6.5rem]">
+              {t("Je digitale", "Your digital")}<br /><span className="text-ev-grape">{t("aanspreek\u00ADpunt.", "go-to.")}</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg md:text-xl">
               {t("Zoek je een logo en huisstijl, wil je een website laten maken, een app laten bouwen of AI slim inzetten in je bedrijf? Ik denk met je mee en regel het van A tot Z.",

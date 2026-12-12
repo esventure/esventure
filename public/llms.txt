@@ -1,26 +1,17 @@
 # Es Venture
 
-> Digitale studio voor ondernemers. Je digitale aanspreekpunt voor merk, website, app en AI.
-
-Es Venture is er voor kleine ondernemers en MKB zonder eigen IT- of marketingafdeling. Esther Woerdman geeft eerlijk advies, maakt en bouwt, betrekt specialisten en blijft ook na livegang aanspreekpunt.
+> Es Venture is de digitale studio van Esther Woerdman in Amsterdam: het ene digitale aanspreekpunt voor kleine ondernemers en het MKB. Merk, website, app en AI, van A tot Z.
 
 ## Ventures
+- [Brand](https://esventure.nl/brand): logo en huisstijl laten maken. Brand Basis vanaf €1.250, Brand Compleet vanaf €2.450.
+- [Web](https://esventure.nl/web): website laten maken, vindbaar in Google en AI-zoekmachines. Onepager vanaf €1.950, website vanaf €2.950, websitereview €195.
+- [App](https://esventure.nl/app): app laten maken of bouwen. Klikbaar prototype vanaf €1.500, werkende webapp vanaf €4.500, app in de stores vanaf €9.500.
+- [AI](https://esventure.nl/ai): AI inzetten in je bedrijf, AI-automatisering voor het MKB. AI-check €495, eerste automatisering vanaf €2.500.
 
-- [Alle Ventures](/ventures): Vier gelijkwaardige ingangen; je kiest wat je nu nodig hebt.
-- [Brand Venture](/ventures/brand): Logo, huisstijl en online brandbook. Vanaf €1.250.
-- [Web Venture](/ventures/web): Websiteontwerp, bouw, SEO en AI-vindbaarheid. Vanaf €1.950. Brand + Web vanaf €2.950. Websitereview €195.
-- [App Venture](/ventures/app): Klikbaar prototype vanaf €1.500; werkende webapp vanaf €4.500.
-- [AI Venture](/ventures/ai): AI-check €495; eerste automatisering vanaf €2.500.
+Alle prijzen exclusief btw. Na de kennismaking volgt een vaste prijs.
 
-Alle bedragen zijn exclusief btw. De definitieve projectprijs wordt vooraf afgesproken.
-
-## Werk en contact
-
-- [Home](/): Ventures, voorbeeldwerk, werkwijze, Esther en veelgestelde vragen.
-- [Start een project](/start-a-project): Plan met prijsindicatie en contactformulier.
-- [Dennis Gerrits](/work/dennis-gerrits): Merk, brandbook en website.
-- [Studio Ingrid de Reuver](/work/studio-ingrid-de-reuver): Merk- en websiterichting.
-- [HAP](/work/hap): UX en klikbaar prototype, geen afgeronde productie-app.
-- [Privacybeleid](/privacy)
-
-Contact: esther@esventure.nl. Nederlands is de standaard; Engels blijft beschikbaar.
+## Meer
+- [Werk](https://esventure.nl/werk)
+- [Over mij](https://esventure.nl/over-mij)
+- [Kennismaken](https://esventure.nl/kennismaken)
+- Contact: esther@esventure.nl
