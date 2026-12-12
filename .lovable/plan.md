@@ -2,6 +2,14 @@
 
 Je prompt en het PDF-ontwerp zijn de nieuwe basis. De kleuren en fonts blijven zoals we ze hebben: paars #BF5AF2, geel #EDF0A3, lila #F4D9FF, inkt #121212, papier #F6F5F1, donkerpaars #8B2DBF alleen voor kleine tekst. Koppen in Poppins 600, tekst in Nunito Sans. Geen oranje meer in de site zelf. NL blijft de standaard en EN blijft beschikbaar.
 
+## Logo, favicon en brandguide
+Ik gebruik je nieuwe logobestanden en de brandguide als basis:
+- In de header op licht staat het primaire logo: wit met de lijnster op een paars vlak, of de versie voor op paars. Op paars staat de witte variant.
+- In de footer staat het witte logo op paars.
+- Het favicon en het app-icoon komen uit je nieuwe set, ook voor het icoon op het beginscherm van een telefoon.
+- De variant met de paarse ster op geel is een speels accent. De feestelijke sterrenhemel gebruik ik alleen voor bijzondere momenten, zoals het bedankscherm van Kennismaken.
+- De brandguide noemt alleen Poppins. Nunito Sans blijft de lettertekst, zoals je eerder koos.
+
 ## Stijl
 Een bold studio-look: dikke inktranden van 3px, ronde pill-knoppen, harde schaduwen, blokken in een mozaïek, licht gedraaide foto's en kaarten. De vierpuntige ster uit het logo komt overal terug en draait soms langzaam. Bewegingen zijn subtiel en staan uit voor wie minder beweging wil.
 
@@ -25,7 +33,7 @@ Elke pagina krijgt een eigen title, omschrijving en hoofdkop met de zoekwoorden 
 
 ## Punten waar ik bewust van je prompt afwijk
 - In je missie staat "oplossingen". Dat staat op je lijst met woorden die je niet wilt. Ik schrijf het daarom anders, bijvoorbeeld "goed digitaal werk is er voor iedereen".
-- Je site draait niet op Vercel. Ik houd de huidige opzet aan, waarbij alle tekst vooraf klaarstaat voor Google en AI-zoekmachines. Dat is het doel uit je prompt.
+- Hosting blijft zoals nu, ook op Vercel. Alle tekst staat vooraf klaar voor Google en AI-zoekmachines.
 - ANIQ Design en The School of Dutch Language staan nog niet in de site. Ze krijgen een fotoplek en een linkplek tot ik hun websiteadressen en beelden van je heb. Dennis, Ingrid en HAP krijgen hun echte beelden.
 - "Check je site" doet geen echte meting. Het toont een duidelijk gelabelde voorbeeldmelding en verwijst naar de review van €195.
 - De oude casepagina's en Start a project gaan op in Werk en Kennismaken. Oude adressen sturen door, zodat links blijven werken.
