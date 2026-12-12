@@ -174,7 +174,6 @@ export const SiteFooter = () => {
           {navLinks(t).map((l) => <Link key={l.to} to={l.to} className={link}>{l.label}</Link>)}
           <Link to="/kennismaken" className={link}>{t("Kennismaken", "Intro")}</Link>
           <a href="https://www.linkedin.com/in/estherwoerdman/" target="_blank" rel="noopener noreferrer" className={link}>LinkedIn</a>
-          <a href="https://www.instagram.com/esventure.nl/" target="_blank" rel="noopener noreferrer" className={link}>Instagram</a>
           <Link to="/privacy" className={link}>Privacy</Link>
         </nav>
       </div>

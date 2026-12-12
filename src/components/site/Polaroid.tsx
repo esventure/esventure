@@ -14,6 +14,7 @@ export const Polaroid = ({ item, rotate = 0, className, tall }: { item: SiteCase
         )}
       </div>
       <figcaption className="mt-3 font-display font-semibold">{item.name} · <span className="text-ev-grape">{item.tags.join(" + ")}</span></figcaption>
+      {item.status && <p className="mt-1 text-sm font-semibold text-ev-grape">{item.status[lang]}</p>}
     </figure>
   );
 };

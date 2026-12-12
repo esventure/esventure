@@ -32,14 +32,16 @@ const WebPage = () => {
   const [checked, setChecked] = useState("");
   const review = getOffer("web-review");
   const dennis = getCase("dennis-gerrits");
+  const school = getCase("school-of-dutch-language");
+  const aniq = getCase("aniq-design");
   const chip = (a: boolean) => cn("min-h-[48px] rounded-full border-[3px] border-ev-ink px-5 font-display font-semibold text-left", a ? "bg-ev-ink text-ev-white" : "bg-ev-white");
   const kinds: Record<Kind, { label: string; text: string; example: string; url: string; view: React.ReactNode }> = {
     me: { label: t("Ik bén mijn bedrijf", "I am my business"), text: t("Bij jou draait het om jou. Dus jouw gezicht, jouw verhaal en jouw toon staan vooraan.", "With you, it's about you. So your face, your story and your voice come first."), example: t("Zoals bij Dennis Gerrits, privégids in Amsterdam.", "Like Dennis Gerrits, private guide in Amsterdam."), url: "dennisgerrits.com",
       view: <img src={dennis.image} alt={dennis.imageAlt?.[lang]} className="h-full w-full object-cover object-top" /> },
     product: { label: t("Ik verkoop een product", "I sell a product"), text: t("Bij jou draait het om wat je maakt. Dus je product staat groot in beeld en bestellen is makkelijk. Een kleine webshop kan ook, eventueel met Shopify.", "With you, it's about what you make. So your product is big and centre and ordering is easy. A small web shop works too, Shopify if you like."), example: t("Voorbeeld: een kleine webshop.", "Example: a small web shop."), url: "jouwwinkel.nl",
       view: <Mock tone="bg-ev-yellow" title={t("Handgemaakt, in kleine oplage.", "Handmade, in small batches.")} sub={t("[Foto product]", "[Product photo]")} label={t("In winkelmand", "Add to cart")} /> },
-    place: { label: t("Ik heb een plek of school", "I have a place or school"), text: t("Bij jou draait het om de plek en de mensen. Dus je laat zien hoe het voelt om binnen te stappen, en aanmelden is één klik.", "With you, it's about the place and the people. So you show what it feels like to walk in, and signing up is one click."), example: t("Zoals bij The School of Dutch Language.", "Like The School of Dutch Language."), url: "jouwschool.nl",
-      view: <Mock tone="bg-ev-lilac" title="The School of Dutch Language" sub={t("[Foto case]", "[Case photo]")} label={t("Meld je aan", "Sign up")} /> },
+    place: { label: t("Ik heb een plek of school", "I have a place or school"), text: t("Bij jou draait het om de plek en de mensen. Dus je laat zien hoe het voelt om binnen te stappen, en aanmelden is één klik.", "With you, it's about the place and the people. So you show what it feels like to walk in, and signing up is one click."), example: t("Zoals bij The School of Dutch Language.", "Like The School of Dutch Language."), url: school.urlLabel!,
+      view: <img src={school.image} alt={school.imageAlt?.[lang]} className="h-full w-full object-cover object-top" /> },
   };
   const onCheck = (e: FormEvent) => { e.preventDefault(); if (url.trim()) setChecked(url.trim().replace(/^https?:\/\//, "").slice(0, 80)); };
 
@@ -81,12 +83,12 @@ const WebPage = () => {
           <div className="mt-10 grid gap-10 md:grid-cols-[0.9fr_1.1fr] md:items-center">
             <div>
               <H2 className="md:text-5xl">{t("Ik bouw het precies na.", "I build it exactly as drawn.")}</H2>
-              <p className="mt-4 text-lg">{t("Heb je al een ontwerp, van jezelf of van een ontwerper? Dan bouw ik het pixel voor pixel, met SEO en vindbaarheid erbij. Schuif en leg het ontwerp over de gebouwde site.", "Already have a design, your own or from a designer? I build it pixel for pixel, with SEO and findability included. Slide to lay the design over the built site.")}</p>
-              <p className="mt-2 font-semibold text-ev-grape">{t("Zoals bij ANIQ Design.", "Like ANIQ Design.")}</p>
+              <p className="mt-4 text-lg">{t("Heb je al een ontwerp, van jezelf of van een ontwerper? Dan bouw ik het pixel voor pixel, met SEO en vindbaarheid erbij. Bekijk de homepage en dienstenpagina van ANIQ Design met het schuifje.", "Already have a design, your own or from a designer? I build it pixel for pixel, with SEO and findability included. Use the slider to explore the homepage and services page of ANIQ Design.")}</p>
+              <p className="mt-2 font-semibold text-ev-grape">{t("ANIQ Design · In aanbouw. Dit zijn twee pagina's van de website, geen ontwerpvergelijking.", "ANIQ Design · In progress. These are two website pages, not a design comparison.")}</p>
             </div>
-            <Compare label={t("Schuif tussen ontwerp en gebouwde site", "Slide between design and built site")}
-              before={<Mock tone="bg-ev-lilac" title="ANIQ Design" sub={t("[Beeld: gebouwde site]", "[Image: built site]")} label={t("Gebouwd", "Built")} />}
-              after={<Mock tone="bg-ev-paper" title="ANIQ Design" sub={t("[Beeld: ontwerp]", "[Image: design]")} label={t("Ontwerp", "Design")} />} />
+            <Compare label={t("Schuif tussen homepage en dienstenpagina van ANIQ Design", "Slide between the ANIQ Design homepage and services page")}
+              before={<img src={aniq.screens![0].src} alt={aniq.screens![0].alt[lang]} className="h-full w-full object-cover object-top" />}
+              after={<img src={aniq.screens![1].src} alt={aniq.screens![1].alt[lang]} className="h-full w-full object-cover object-top" />} />
           </div>
         )}
       </Section>
