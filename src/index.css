@@ -159,6 +159,28 @@ All colors MUST be HSL.
 }
 
 @layer components {
+  /* Calm homepage treatment; other pages retain the studio styling. */
+  .ev-home header {
+    border-bottom: 1px solid hsl(var(--ev-ink) / 0.15);
+  }
+  .ev-home header nav > a:not(:last-child) {
+    border-color: transparent;
+    background-color: transparent;
+  }
+  .ev-home a.rounded-full,
+  .ev-home header button,
+  .ev-home header [role="group"] {
+    border-width: 1px;
+    box-shadow: none;
+  }
+  .ev-home main + section {
+    border-width: 0;
+  }
+  .ev-home main + section > svg {
+    animation: none;
+    opacity: 0.35;
+  }
+
   /* Editorial section rhythm */
   .section-pad {
     @apply py-24 md:py-36;

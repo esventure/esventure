@@ -208,9 +208,10 @@ export const offerLine = (id: string, lang: Lang) => {
 
 interface ShellProps {
   tone: Tone; path: string; title: string; description: string; children: ReactNode;
+  className?: string;
   current?: VentureSlug; cta?: { title: string; button?: string; to?: string };
 }
-export const PageShell = ({ tone, path, title, description, children, current, cta }: ShellProps) => {
+export const PageShell = ({ tone, path, title, description, children, className, current, cta }: ShellProps) => {
   const { lang } = useLang();
   const url = `https://esventure.nl${path === "/" ? "/" : path}`;
   useEffect(() => { document.title = title; }, [title]);
@@ -238,7 +239,7 @@ export const PageShell = ({ tone, path, title, description, children, current, c
         })}</script>
       </Head>
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-ev-white focus:px-4 focus:py-2">Skip</a>
-      <div className="min-h-screen overflow-x-clip bg-ev-white font-sans text-ev-ink">
+      <div className={cn("min-h-screen overflow-x-clip bg-ev-white font-sans text-ev-ink", className)}>
         <SiteHeader tone={tone} />
         <main id="main">{children}</main>
         {current && <SeeAlso current={current} />}
