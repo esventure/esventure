@@ -8,3 +8,4 @@
 - Unconfirmed case studies and demos are excluded; AI examples are hypothetical applications, not claimed client outcomes.
 - Case screenshots and publication status are shared through `src/content/cases.ts`; never treat two page screenshots as a design-versus-build comparison.
 - Scope calm homepage styling through PageShell's optional className and `.ev-home`; shared studio styling must remain unchanged on other pages.
+- Shared decorative Star uses the original geometry from public/favicon.svg with currentColor, so brand marks remain consistent across pages.

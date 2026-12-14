@@ -27,10 +27,18 @@ export const toneBg: Record<Tone, string> = {
   white: "bg-ev-white text-ev-ink",
 };
 
-/** The four-line star from the logo. */
+/** Original star geometry and placement extracted from public/favicon.svg. */
 export const Star = ({ className, spin }: { className?: string; spin?: boolean }) => (
   <svg viewBox="0 0 100 100" aria-hidden="true" className={cn(spin && "ev-spin", className)}>
-    <path d="M50 4 C53 38 62 47 96 50 C62 53 53 62 50 96 C47 62 38 53 4 50 C38 47 47 38 50 4 Z" fill="none" stroke="currentColor" strokeWidth="5" strokeLinejoin="round" />
+    <g transform="translate(8.182 12.416) scale(0.8640)">
+      <g transform="rotate(4 48.4 43.5)" stroke="currentColor" strokeWidth="3" strokeLinecap="round">
+        <path d="M50.1181 3.7758 C48.1697 42.4905 48.1697 42.4905 85.0687 46.8697 C48.7335 42.6221 48.7264 42.7037 43.7298 83.3714 C47.7576 43.4411 47.7433 43.6043 3.48108 39.758 C48.7939 41.6944 48.734 41.6768 50.1048 3.77474 Z" fill="currentColor" stroke="none" />
+        <path d="M50.1181 3.7758C48.1697 42.4905 48.1697 42.4905 85.0687 46.8697" fill="none" />
+        <path d="M43.7298 83.3714C48.7264 42.7037 48.7335 42.6221 85.0636 46.9265" fill="none" />
+        <path d="M43.7298 83.3715C47.7576 43.4411 47.7433 43.6043 3.48108 39.758" fill="none" />
+        <path d="M50.1048 3.77474C48.734 41.6768 48.7939 41.6944 3.48324 39.732" fill="none" />
+      </g>
+    </g>
   </svg>
 );
 
