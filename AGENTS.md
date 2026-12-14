@@ -9,3 +9,4 @@
 - Case screenshots and publication status are shared through `src/content/cases.ts`; never treat two page screenshots as a design-versus-build comparison.
 - Scope calm homepage styling through PageShell's optional className and `.ev-home`; shared studio styling must remain unchanged on other pages.
 - Shared decorative Star uses the original geometry from public/favicon.svg with currentColor, so brand marks remain consistent across pages.
+- Keep the Esther-centred hero composition local to Index.tsx; desktop satellite copy becomes linear copy before the actions and photo on mobile to avoid face overlays.

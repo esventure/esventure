@@ -1,5 +1,9 @@
 # Roadmap
 
+## Hero 2 · Esther centraal
+- [x] Gecentreerde kop, centrale foto en rustige tekstblokken naast de foto.
+- [x] Desktop, mobiel, NL/EN en beide actielinks controleren zonder andere secties te wijzigen.
+
 ## Nieuwe website: je digitale aanspreekpunt
 - [x] Basis: kleuren, nieuw logo en favicon, header, Bekijk ook, slot-CTA, footer.
 - [x] Home, Brand, Web, App, AI, Werk, Over mij, Kennismaken in NL en EN.
