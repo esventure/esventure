@@ -25,7 +25,7 @@ const Index = () => {
         <div className="container mx-auto grid items-center gap-10 px-4 md:grid-cols-[1.4fr_0.8fr] md:px-8">
           <div className="min-w-0">
             <Eyebrow className="text-ev-lilac">{t("Voor kleine ondernemers en MKB", "For small businesses and SMEs")}</Eyebrow>
-            <h1 className="mt-5 font-display text-[clamp(1.9rem,8.7vw,4rem)] font-semibold leading-[1.04] ev-tight md:text-[clamp(2.6rem,5.2vw,4.6rem)]">
+            <h1 className="mt-5 font-display text-ev-lilac text-[clamp(1.9rem,8.7vw,4rem)] font-semibold leading-[1.04] ev-tight md:text-[clamp(2.6rem,5.2vw,4.6rem)]">
               {t("Je digitale", "Your digital")}<br /><span className="whitespace-nowrap text-ev-yellow">{t("aanspreekpunt.", "go-to.")}</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg md:text-xl">
