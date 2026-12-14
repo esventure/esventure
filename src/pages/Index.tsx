@@ -21,7 +21,7 @@ const Index = () => {
       title={t("Es Venture: digitaal aanspreekpunt voor kleine ondernemers en MKB", "Es Venture: your digital partner for small businesses and SMEs")}
       description={t("Eén persoon die meedenkt en bouwt, van merk en website tot app en AI. Es Venture is het digitale aanspreekpunt voor kleine ondernemers en MKB, voor een eerlijke prijs.", "One person who thinks along and builds, from brand and website to app and AI. Es Venture is the digital partner for small businesses and SMEs, at a fair price.")}
       cta={{ title: t("Wat mag ik van je bord nemen?", "What can I take off your plate?") }}>
-      <section className="relative z-10 mb-8 bg-ev-purple pt-10 md:mb-12 md:pt-16">
+      <section className="relative z-10 mb-8 bg-ev-purple pt-6 md:mb-12 md:pt-4">
         <div className="container mx-auto grid items-end gap-10 px-4 md:grid-cols-[1.3fr_0.95fr] md:px-8">
           <div className="min-w-0 md:pb-20">
             <Eyebrow className="text-ev-lilac">{t("Voor kleine ondernemers en MKB", "For small businesses and SMEs")}</Eyebrow>
