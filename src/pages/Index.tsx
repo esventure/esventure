@@ -21,9 +21,9 @@ const Index = () => {
       title={t("Es Venture: digitaal aanspreekpunt voor kleine ondernemers en MKB", "Es Venture: your digital partner for small businesses and SMEs")}
       description={t("Eén persoon die meedenkt en bouwt, van merk en website tot app en AI. Es Venture is het digitale aanspreekpunt voor kleine ondernemers en MKB, voor een eerlijke prijs.", "One person who thinks along and builds, from brand and website to app and AI. Es Venture is the digital partner for small businesses and SMEs, at a fair price.")}
       cta={{ title: t("Wat mag ik van je bord nemen?", "What can I take off your plate?") }}>
-      <section className="relative overflow-hidden bg-ev-purple pb-14 pt-10 md:pb-20 md:pt-16">
-        <div className="container mx-auto grid items-center gap-10 px-4 md:grid-cols-[1.4fr_0.8fr] md:px-8">
-          <div className="min-w-0">
+      <section className="relative z-10 mb-8 bg-ev-purple pt-10 md:mb-12 md:pt-16">
+        <div className="container mx-auto grid items-end gap-10 px-4 md:grid-cols-[1.3fr_0.95fr] md:px-8">
+          <div className="min-w-0 md:pb-20">
             <Eyebrow className="text-ev-lilac">{t("Voor kleine ondernemers en MKB", "For small businesses and SMEs")}</Eyebrow>
             <h1 className="mt-5 font-display text-ev-lilac text-[clamp(1.9rem,8.7vw,4rem)] font-semibold leading-[1.04] ev-tight md:text-[clamp(2.6rem,5.2vw,4.6rem)]">
               {t("Je digitale", "Your digital")}<br /><span className="whitespace-nowrap text-ev-yellow">{t("aanspreekpunt.", "go-to.")}</span>
@@ -37,7 +37,7 @@ const Index = () => {
               <Link to="/werk" className="inline-flex min-h-[48px] items-center gap-2 font-display font-semibold text-ev-lilac underline underline-offset-4">{t("Bekijk mijn werk", "See my work")} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
             </div>
           </div>
-          <div className="relative mx-auto w-full max-w-sm">
+          <div className="relative mx-auto w-full max-w-md translate-y-8 md:translate-y-12">
             <Star className="absolute -right-3 -top-6 z-10 h-16 w-16 text-ev-yellow md:h-20 md:w-20" />
             <div className="overflow-hidden rounded-[1.25rem] bg-ev-lilac">
               <img src={estherPhoto} alt={t("Esther Woerdman van Es Venture", "Esther Woerdman of Es Venture")} className="aspect-[4/5] w-full object-cover" />
