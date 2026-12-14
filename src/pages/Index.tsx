@@ -21,19 +21,19 @@ const Index = () => {
       title={t("Es Venture: digitaal aanspreekpunt voor kleine ondernemers en MKB", "Es Venture: your digital partner for small businesses and SMEs")}
       description={t("Eén persoon die meedenkt en bouwt, van merk en website tot app en AI. Es Venture is het digitale aanspreekpunt voor kleine ondernemers en MKB, voor een eerlijke prijs.", "One person who thinks along and builds, from brand and website to app and AI. Es Venture is the digital partner for small businesses and SMEs, at a fair price.")}
       cta={{ title: t("Wat mag ik van je bord nemen?", "What can I take off your plate?") }}>
-      <section className="relative overflow-hidden bg-ev-purple pb-14 pt-10 md:pb-20 md:pt-16">
+      <section className="relative overflow-hidden bg-ev-purple pb-14 pt-10 text-ev-white md:pb-20 md:pt-16">
         <div className="container mx-auto grid items-center gap-10 px-4 md:grid-cols-[1.4fr_0.8fr] md:px-8">
           <div className="min-w-0">
-            <Eyebrow>{t("Voor kleine ondernemers en MKB", "For small businesses and SMEs")}</Eyebrow>
+            <Eyebrow className="text-ev-lilac">{t("Voor kleine ondernemers en MKB", "For small businesses and SMEs")}</Eyebrow>
             <h1 className="mt-5 font-display text-[clamp(1.9rem,8.7vw,4rem)] font-semibold leading-[1.04] ev-tight md:text-[clamp(2.6rem,5.2vw,4.6rem)]">
-              {t("Je digitale", "Your digital")}<br /><span className="whitespace-nowrap text-ev-yellow">{t("aanspreekpunt.", "go-to.")}</span>
+              {t("Je digitale", "Your digital")}<br /><span className="whitespace-nowrap text-ev-lilac">{t("aanspreekpunt.", "go-to.")}</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg md:text-xl">
               {t("Eén persoon die meedenkt én bouwt. Van je merk en website tot een app of AI in je bedrijf. Voor een eerlijke prijs.", "One person who thinks along and builds. From your brand and website to an app or AI in your business. At a fair price.")}
             </p>
-            <p className="mt-3 max-w-xl text-lg">{t("Ik ben Esther. Vertel wat je nodig hebt, dan zoeken we samen de beste route.", "I'm Esther. Tell me what you need and we'll find the best way forward together.")}</p>
+            <p className="mt-3 max-w-xl text-lg text-ev-lilac">{t("Ik ben Esther. Vertel wat je nodig hebt, dan zoeken we samen de beste route.", "I'm Esther. Tell me what you need and we'll find the best way forward together.")}</p>
             <div className="mt-8 flex flex-wrap items-center gap-5">
-              <Btn to="/kennismaken" variant="yellow">{t("Plan een gratis kennismaking", "Book a free intro")}</Btn>
+              <Btn to="/kennismaken" variant="yellow" className="border-transparent text-ev-grape">{t("Plan een gratis kennismaking", "Book a free intro")}</Btn>
               <Link to="/werk" className="inline-flex min-h-[48px] items-center gap-2 font-display font-semibold underline underline-offset-4">{t("Bekijk mijn werk", "See my work")} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
             </div>
           </div>
