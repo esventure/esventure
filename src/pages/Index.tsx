@@ -33,7 +33,7 @@ const Index = () => {
             </p>
             <p className="mt-3 max-w-xl text-lg text-ev-lilac">{t("Ik ben Esther. Vertel wat je nodig hebt, dan zoeken we samen de beste route.", "I'm Esther. Tell me what you need and we'll find the best way forward together.")}</p>
             <div className="mt-8 flex flex-wrap items-center gap-5">
-              <Btn to="/kennismaken" variant="yellow" className="!border-0 text-ev-purple">{t("Plan een gratis kennismaking", "Book a free intro")}</Btn>
+              <Btn to="/kennismaken" variant="yellow" className="!border-0 bg-ev-lilac text-ev-yellow">{t("Plan een gratis kennismaking", "Book a free intro")}</Btn>
               <Link to="/werk" className="inline-flex min-h-[48px] items-center gap-2 font-display font-semibold text-ev-lilac underline underline-offset-4">{t("Bekijk mijn werk", "See my work")} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
             </div>
           </div>
