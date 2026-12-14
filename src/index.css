@@ -189,11 +189,9 @@ All colors MUST be HSL.
   .ev-home header nav > a:not(:last-child):hover,
   .ev-home header nav > a:not(:last-child):focus-visible,
   .ev-home header #mobile-menu .grid a:hover,
-  .ev-home header #mobile-menu .grid a:focus-visible,
-  .ev-home header .ev-header-cta:hover,
-  .ev-home header .ev-header-cta:focus-visible {
-    background-color: hsl(var(--ev-grape));
-    color: hsl(var(--ev-lilac));
+  .ev-home header #mobile-menu .grid a:focus-visible {
+    background-color: transparent;
+    color: hsl(var(--ev-grape));
   }
   .ev-home a.rounded-full,
   .ev-home header button,
