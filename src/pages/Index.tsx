@@ -29,20 +29,22 @@ const Index = () => {
               {t("Je digitale", "Your digital")}<br /><span className="whitespace-nowrap text-ev-yellow">{t("aanspreekpunt.", "go-to.")}</span>
             </h1>
           </div>
-          <div className="mx-auto mt-6 grid max-w-6xl grid-cols-1 items-center gap-5 text-center lg:mt-7 lg:grid-cols-[1fr_1.65fr_1fr] lg:gap-x-10 lg:gap-y-0 lg:text-left">
-            <div className="order-1 mx-auto max-w-sm text-lg text-ev-lilac lg:order-2 lg:col-start-1 lg:row-start-2 lg:pb-10">
+          <div className="mx-auto mt-6 grid max-w-5xl grid-cols-1 items-center gap-6 text-center lg:mt-8 lg:grid-cols-2 lg:gap-x-16 lg:text-left">
+            <div className="mx-auto w-full max-w-md lg:col-start-2 lg:row-start-1 lg:py-12">
+            <div className="text-lg text-ev-lilac">
               <p className="font-display text-xl font-semibold leading-snug">{t("Eén persoon die meedenkt én bouwt.", "One person who thinks along and builds.")}</p>
               <p className="mt-3 leading-relaxed">{t("Van je merk en website tot een app of AI in je bedrijf. Voor een eerlijke prijs.", "From your brand and website to an app or AI in your business. At a fair price.")}</p>
             </div>
-            <p className="order-2 mx-auto max-w-sm text-lg leading-relaxed text-ev-lilac lg:order-4 lg:col-start-3 lg:row-start-2 lg:pb-10">
+            <p className="mt-6 text-lg leading-relaxed text-ev-lilac">
               <span className="mb-3 block font-display text-xl font-semibold">{t("Ik ben Esther.", "I'm Esther.")}</span>
               {t("Vertel wat je nodig hebt, dan zoeken we samen de beste route.", "Tell me what you need and we'll find the best way forward together.")}
             </p>
-            <div className="order-3 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 lg:order-1 lg:col-span-3 lg:row-start-1">
+            <div className="mt-7 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 lg:justify-start">
               <Btn to="/kennismaken" variant="yellow" className="!border-0 bg-ev-lilac text-ev-grape">Plan een belletje</Btn>
               <Link to="/werk" className="inline-flex min-h-[48px] items-center gap-2 font-display font-semibold text-ev-lilac underline underline-offset-4">{t("Bekijk mijn werk", "See my work")} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
             </div>
-            <div className="relative order-4 mx-auto w-full max-w-md translate-y-8 md:translate-y-12 lg:order-3 lg:col-start-2 lg:row-start-2">
+            </div>
+            <div className="relative mx-auto w-full max-w-md translate-y-8 md:translate-y-12 lg:col-start-1 lg:row-start-1">
               <Star className="absolute -right-2 -top-5 z-10 h-16 w-16 text-ev-yellow md:h-20 md:w-20" />
               <div className="overflow-hidden rounded-[1.25rem] bg-ev-lilac">
                 <img src={estherPhoto} alt={t("Esther Woerdman van Es Venture", "Esther Woerdman of Es Venture")} className="aspect-[4/5] w-full object-cover" />

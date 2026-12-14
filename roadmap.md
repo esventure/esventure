@@ -1,7 +1,7 @@
 # Roadmap
 
 ## Hero 2 · Esther centraal
-- [x] Gecentreerde kop, centrale foto en rustige tekstblokken naast de foto.
+- [x] Gecentreerde kop, foto links en beide tekstblokken met acties rechts.
 - [x] Desktop, mobiel, NL/EN en beide actielinks controleren zonder andere secties te wijzigen.
 
 ## Nieuwe website: je digitale aanspreekpunt
