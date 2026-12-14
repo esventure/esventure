@@ -28,10 +28,10 @@ const Index = () => {
             <h1 className="mt-5 font-display text-ev-lilac text-[clamp(1.9rem,8.7vw,4rem)] font-semibold leading-[1.04] ev-tight md:text-[clamp(2.6rem,5.2vw,4.6rem)]">
               {t("Je digitale", "Your digital")}<br /><span className="whitespace-nowrap text-ev-yellow">{t("aanspreekpunt.", "go-to.")}</span>
             </h1>
-            <p className="mt-6 max-w-xl text-lg md:text-xl">
+            <p className="mt-6 max-w-xl text-lg text-ev-lilac md:text-xl">
               {t("Eén persoon die meedenkt én bouwt. Van je merk en website tot een app of AI in je bedrijf. Voor een eerlijke prijs.", "One person who thinks along and builds. From your brand and website to an app or AI in your business. At a fair price.")}
             </p>
-            <p className="mt-3 max-w-xl text-lg">{t("Ik ben Esther. Vertel wat je nodig hebt, dan zoeken we samen de beste route.", "I'm Esther. Tell me what you need and we'll find the best way forward together.")}</p>
+            <p className="mt-3 max-w-xl text-lg text-ev-lilac">{t("Ik ben Esther. Vertel wat je nodig hebt, dan zoeken we samen de beste route.", "I'm Esther. Tell me what you need and we'll find the best way forward together.")}</p>
             <div className="mt-8 flex flex-wrap items-center gap-5">
               <Btn to="/kennismaken" variant="yellow">{t("Plan een gratis kennismaking", "Book a free intro")}</Btn>
               <Link to="/werk" className="inline-flex min-h-[48px] items-center gap-2 font-display font-semibold underline underline-offset-4">{t("Bekijk mijn werk", "See my work")} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
