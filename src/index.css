@@ -166,6 +166,25 @@ All colors MUST be HSL.
   .ev-home header nav > a:not(:last-child) {
     border-color: transparent;
     background-color: transparent;
+    color: hsl(var(--ev-lilac));
+    font-size: 1rem;
+    padding-inline: 0.75rem;
+  }
+  .ev-home header #mobile-menu {
+    background-color: hsl(var(--ev-purple));
+  }
+  .ev-home header #mobile-menu .grid a {
+    color: hsl(var(--ev-lilac));
+    border-color: hsl(var(--ev-lilac) / 0.3);
+    font-size: 1.125rem;
+  }
+  .ev-home header .ev-header-cta {
+    background-color: hsl(var(--ev-lilac));
+    color: hsl(var(--ev-grape));
+    border: 0;
+    box-shadow: none;
+    min-height: 48px;
+    font-size: 1rem;
   }
   .ev-home a.rounded-full,
   .ev-home header button,

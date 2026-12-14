@@ -111,7 +111,7 @@ export const SiteHeader = ({ tone }: { tone: Tone }) => {
             </NavLink>
           ))}
           <LangSwitch />
-          <Btn to="/kennismaken" variant={cta} className="ml-1 min-h-[44px] px-5 text-sm">{t("Plan een kennismaking", "Book an intro")}</Btn>
+          <Btn to="/kennismaken" variant={cta} className="ev-header-cta ml-1 min-h-[44px] px-5 text-sm">{t("Plan een belletje", "Book a call")}</Btn>
         </nav>
         <div className="flex items-center gap-2 lg:hidden">
           <LangSwitch />
@@ -128,7 +128,7 @@ export const SiteHeader = ({ tone }: { tone: Tone }) => {
               <Link key={l.to} to={l.to} onClick={() => setOpen(false)} className="flex min-h-[52px] items-center justify-center rounded-full border-[3px] border-ev-ink font-display font-semibold">{l.label}</Link>
             ))}
           </div>
-          <Btn to="/kennismaken" variant="purple" className="mt-4 w-full" onClick={() => setOpen(false)}>{t("Plan een kennismaking", "Book an intro")}</Btn>
+          <Btn to="/kennismaken" variant="purple" className="ev-header-cta mt-4 w-full" onClick={() => setOpen(false)}>{t("Plan een belletje", "Book a call")}</Btn>
         </nav>
       )}
     </header>
