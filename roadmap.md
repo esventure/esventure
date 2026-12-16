@@ -1,5 +1,10 @@
 # Roadmap
 
+## Homepage vanuit de bezoekersvraag
+- [x] Intro concreet maken en aanklikbare situaties vóór de diensten zetten.
+- [x] Aanpak als persoonlijk verhaal; ervaring, prijzen en laagdrempelige afsluiting daarna.
+- [x] Situaties, toetsenbediening, links, NL/EN en computer/mobiel controleren.
+
 ## Hero 2 · Esther centraal
 - [x] Gecentreerde kop, foto links en beide tekstblokken met acties rechts.
 - [x] Desktop, mobiel, NL/EN en beide actielinks controleren zonder andere secties te wijzigen.

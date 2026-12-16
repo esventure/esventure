@@ -10,3 +10,4 @@
 - Scope calm homepage styling through PageShell's optional className and `.ev-home`; shared studio styling must remain unchanged on other pages.
 - Shared decorative Star uses the original geometry from public/favicon.svg with currentColor, so brand marks remain consistent across pages.
 - Keep the hero composition local to Index.tsx; its centred heading sits above the desktop photo-left/copy-right row, with copy and actions before the photo on mobile to avoid face overlays.
+- Keep the homepage situation selector local to Index.tsx with bilingual copy and one selected answer; it illustrates Esther's thinking without collecting data or generating an assessment.
