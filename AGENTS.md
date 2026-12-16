@@ -10,5 +10,3 @@
 - Scope calm homepage styling through PageShell's optional className and `.ev-home`; shared studio styling must remain unchanged on other pages.
 - Shared decorative Star uses the original geometry from public/favicon.svg with currentColor, so brand marks remain consistent across pages.
 - Keep the hero composition local to Index.tsx; its centred heading sits above the desktop photo-left/copy-right row, with copy and actions before the photo on mobile to avoid face overlays.
-- Homepage situation picker content lives in `src/content/situations.ts` and references offer ids, so its prices always derive from `ventures.ts`.
-- The homepage booking button uses the shared `.ev-book` / `.ev-header-cta` style and one localized label, so hero and header stay identical.

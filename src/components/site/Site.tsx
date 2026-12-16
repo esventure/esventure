@@ -155,14 +155,13 @@ export const SeeAlso = ({ current }: { current: VentureSlug }) => {
   );
 };
 
-export const CtaBand = ({ title, button, note, to = "/kennismaken" }: { title: string; button?: string; note?: string; to?: string }) => {
+export const CtaBand = ({ title, button, to = "/kennismaken" }: { title: string; button?: string; to?: string }) => {
   const { t } = useLang();
   return (
     <section className="relative overflow-hidden border-y-[3px] border-ev-ink bg-ev-purple py-16 text-ev-ink md:py-24">
       <Star className="absolute -right-10 -top-10 h-52 w-52 text-ev-yellow md:h-72 md:w-72" spin />
       <div className="container relative mx-auto px-4 md:px-8">
         <h2 className="max-w-3xl font-display text-4xl font-semibold leading-[1.02] text-ev-white ev-tight md:text-7xl">{title}</h2>
-        {note && <p className="mt-5 max-w-xl text-lg font-semibold text-ev-lilac">{note}</p>}
         <div className="mt-8 flex flex-wrap items-center gap-5">
           <Btn to={to} variant="yellow">{button ?? t("Plan een gratis kennismaking", "Book a free intro")}</Btn>
           <a href={`mailto:${CONTACT_EMAIL}`} className="font-display text-lg font-semibold underline decoration-[3px] underline-offset-4">{CONTACT_EMAIL}</a>
@@ -218,7 +217,7 @@ export const offerLine = (id: string, lang: Lang) => {
 interface ShellProps {
   tone: Tone; path: string; title: string; description: string; children: ReactNode;
   className?: string;
-  current?: VentureSlug; cta?: { title: string; button?: string; note?: string; to?: string };
+  current?: VentureSlug; cta?: { title: string; button?: string; to?: string };
 }
 export const PageShell = ({ tone, path, title, description, children, className, current, cta }: ShellProps) => {
   const { lang } = useLang();
