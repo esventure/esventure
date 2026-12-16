@@ -37,6 +37,12 @@ const Index = () => {
       answer: t("We kijken voor wie je idee is en welk probleem het oplost. Daarna bepalen we wat je als eerste moet kunnen uitproberen. Dat kan een klikbaar prototype zijn of een eerste werkende versie. Niet alles tegelijk: eerst ontdekken wat werkt.", "We'll look at who your idea is for and what problem it solves. Then we decide what you need to try first. That could be a clickable prototype or a first working version. Not everything at once: first, find out what works."),
       start: t("Wie zou je met je idee willen helpen?", "Who would you like your idea to help?"),
     },
+    {
+      question: t("Ik wil iets met AI", "I want to do something with AI"),
+      title: t("Samen ontdekken waar AI je helpt.", "Let's find out where AI can help you."),
+      answer: t("Je hoeft nog geen concreet plan te hebben. Ik kijk met je mee naar je bedrijf: waar zit veel uitzoekwerk, waar blijft kennis liggen en wat zou makkelijker kunnen? We kiezen één kans om klein uit te proberen. En als iets zonder AI beter werkt, zeg ik dat ook.", "You don't need a concrete plan yet. I'll look at your business with you: what takes a lot of research, what knowledge goes unused, and what could be easier? We choose one opportunity to try on a small scale. And if something works better without AI, I'll say so."),
+      start: t("Wat zou je met AI makkelijker willen maken in je bedrijf?", "What would you like AI to make easier in your business?"),
+    },
   ];
   const situation = situations[selectedSituation];
   return (
