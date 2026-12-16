@@ -178,7 +178,8 @@ All colors MUST be HSL.
     border-color: hsl(var(--ev-lilac) / 0.3);
     font-size: 1.125rem;
   }
-  .ev-home header .ev-header-cta {
+  .ev-home header .ev-header-cta,
+  .ev-home a.ev-book {
     background-color: hsl(var(--ev-lilac));
     color: hsl(var(--ev-grape));
     border: 0;

@@ -12,4 +12,5 @@
 - [x] Instagram-link verwijderen: Esther heeft nog geen account.
 - [x] Homepage rustiger: lichte randen, rechte kaarten en hoofdboodschap voor kleine ondernemers en MKB.
 - [x] Cases van homepage verwijderd; verwijzing naar Werk behouden.
+- [x] Homepage opnieuw opgebouwd rond de vraag van de bezoeker: Waar sta je nu, Zo werk ik, Wie is dat dan, Ventures, Werk, afsluiter.
 - [ ] Styleguide bijwerken naar de nieuwe stijl.
