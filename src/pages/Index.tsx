@@ -14,7 +14,7 @@ const Index = () => {
   const [selectedSituation, setSelectedSituation] = useState(0);
   const situations = [
     {
-      question: t("Mijn bedrijf is gegroeid, maar mijn uitstraling niet.", "My business has grown, but my brand hasn't."),
+      question: t("Ons bedrijf is gegroeid, maar onze uitstraling niet.", "Our business has grown, but our brand hasn't."),
       title: t("Eerst kijken wat nog bij je past.", "First, let's see what still fits."),
       answer: t("Ik wil weten wie je nu wilt bereiken en wat je wilt uitstralen. Daarna kijk ik naar je merk en website: wat werkt nog, en waar wringt het? Misschien is aanscherpen genoeg. Misschien hebben ze samen aandacht nodig.", "I want to understand who you want to reach now and how you want to come across. Then I look at your brand and website: what still works, and what doesn't? A few changes might be enough. Or they might need attention together."),
       start: t("Wat is er veranderd in je bedrijf?", "What's changed in your business?"),
@@ -26,7 +26,7 @@ const Index = () => {
       start: t("Wat zou je website beter voor je moeten doen?", "What should your website do better for you?"),
     },
     {
-      question: t("Ik ben te veel tijd kwijt aan terugkerend werk.", "I'm spending too much time on repetitive work."),
+      question: t("We zijn te veel tijd kwijt aan terugkerend werk.", "We're spending too much time on repetitive work."),
       title: t("Beginnen bij je werk, niet bij AI.", "Start with your work, not with AI."),
       answer: t("Laat me zien wat je steeds opnieuw doet. Ik kijk waar je tijd verliest en wat eenvoudiger kan. Soms helpt een betere werkwijze. Soms een automatisering, een eigen tool of AI. We kiezen wat echt helpt, niet wat het nieuwste klinkt.", "Show me what you keep doing over and over. I'll look at where you lose time and what could be simpler. Sometimes a better process helps. Sometimes an automation, a custom tool or AI. We choose what actually helps, not what sounds newest."),
       start: t("Welk klusje zou je het liefst niet meer zelf doen?", "Which task would you love to stop doing yourself?"),
